@@ -1,338 +1,23 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate"><meta http-equiv="Pragma" content="no-cache"><meta http-equiv="Expires" content="0">
-<title>OBSCURE BETS THAT PAY — Private Sportsbook</title>
-<style>
-:root{--bg:#0b0d10;--panel:#14181e;--panel2:#1a2028;--line:#28313c;--muted:#8995a3;--text:#edf1f5;--gold:#d9b66d;--green:#45c486;--red:#ed7272}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.45 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
-button,input,select{font:inherit}button{cursor:pointer;border:0}
-.top{height:68px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 22px;background:#101318;position:sticky;top:0;z-index:5}
-.brand{font-weight:900;letter-spacing:.19em;font-size:19px}.brand span{color:var(--gold)}.sub{font-size:9px;letter-spacing:.18em;color:var(--muted);margin-top:2px}
-.topright{display:flex;gap:12px;align-items:center}.wallet{background:#20262e;border:1px solid var(--line);padding:9px 13px;border-radius:8px;color:var(--gold);font-weight:800}
-.layout{max-width:1440px;margin:auto;padding:22px;display:grid;grid-template-columns:210px minmax(0,1fr) 310px;gap:18px}
-.side,.panel,.card{background:var(--panel);border:1px solid var(--line);border-radius:11px}
-.side{padding:13px;height:max-content;position:sticky;top:86px}.nav{display:flex;flex-direction:column;gap:5px}.nav button{background:transparent;color:#aab4c0;text-align:left;padding:11px;border-radius:7px}.nav button.active,.nav button:hover{background:#242b34;color:var(--text)}.nav .cap{font-size:10px;color:#647180;letter-spacing:.15em;padding:17px 10px 5px}
-main{min-width:0}.hero{display:flex;justify-content:space-between;align-items:end;margin:2px 0 17px}.eyebrow{color:var(--gold);font-size:10px;letter-spacing:.17em;font-weight:800}.hero h1{font-size:25px;margin:4px 0 0}.date{color:var(--muted);font-size:12px}
-.notice{background:#211d14;border:1px solid #51452a;color:#d9c28e;padding:11px 13px;border-radius:8px;margin-bottom:16px;font-size:12px}
-.tabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:14px}.tab{background:#171c22;color:#aeb8c4;border:1px solid var(--line);padding:8px 13px;border-radius:7px}.tab.active{background:#3b3322;border-color:#8e7544;color:#f0d99f}
-.sectionhead{display:flex;justify-content:space-between;align-items:center;margin:17px 0 9px}.sectionhead h2{font-size:14px;margin:0}.muted{color:var(--muted);font-size:11px}
-.match{padding:14px;margin-bottom:9px}.matchtop{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px}.league{color:var(--muted);font-size:10px;letter-spacing:.08em}.live{color:#ff7777;font-size:10px;font-weight:800}.teams{font-size:14px;font-weight:700;margin-top:5px}.score{color:var(--gold);margin-left:7px}.market{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}.odd{background:#202731;color:#e7edf3;border:1px solid #303b48;border-radius:7px;padding:9px 7px;text-align:center;min-width:0}.odd:hover{border-color:var(--gold)}.odd small{display:block;color:#9ba7b4;font-size:10px;margin-bottom:4px}.odd strong{font-size:13px}.odd.selected{background:#403721;border-color:var(--gold);color:#ffe5a6}
-.right{position:sticky;top:86px;height:max-content}.panel{padding:14px;margin-bottom:12px}.panel h3{margin:0 0 12px;font-size:14px}.slipempty{padding:25px 8px;text-align:center;color:var(--muted);font-size:12px}.pick{border-top:1px solid var(--line);padding:11px 0}.pick:first-child{border-top:0}.picktitle{font-weight:700;font-size:12px}.pickmeta{color:var(--muted);font-size:10px;margin:3px 0 7px}.remove{float:right;background:transparent;color:#9aa5b1}.stake{width:100%;padding:10px;background:#0e1217;border:1px solid var(--line);border-radius:7px;color:white;margin:7px 0}.calc{display:flex;justify-content:space-between;font-size:12px;margin:7px 0;color:#aeb8c4}.calc b{color:var(--text)}.primary{width:100%;padding:12px;border-radius:7px;background:var(--gold);color:#17130b;font-weight:900;margin-top:10px}.primary:disabled{opacity:.4;cursor:not-allowed}.smallbtn{background:#252d37;color:#dbe2e9;padding:8px 10px;border-radius:6px;font-size:11px}
-.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-bottom:15px}.metric{background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:12px}.metric small{color:var(--muted);display:block;font-size:10px}.metric b{display:block;font-size:18px;margin-top:4px}.positive{color:var(--green)!important}.negative{color:var(--red)!important}
-.hidden{display:none!important}.historyrow{padding:12px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;font-size:12px}.historyrow:first-child{border-top:0}.pill{font-size:9px;border-radius:20px;padding:3px 7px;background:#29313a;color:#b9c4cf}.pill.open{color:#e6ca87;background:#3a3221}.pill.won{color:#69d7a1;background:#193629}.pill.lost{color:#f28b8b;background:#3b2224}
-input[type=number]{appearance:textfield}.empty{padding:28px;text-align:center;color:var(--muted);background:var(--panel);border:1px dashed var(--line);border-radius:9px}
-@media(max-width:1050px){.layout{grid-template-columns:175px minmax(0,1fr)}.right{grid-column:2;position:static;display:grid;grid-template-columns:1fr 1fr;gap:12px}.right .panel{margin:0}}
-@media(max-width:700px){.top{height:auto;min-height:68px;padding:8px 10px;gap:7px}.top>div:first-child{min-width:0}.brand{white-space:nowrap;font-size:clamp(12px,3.7vw,15px);letter-spacing:.08em}.sub{font-size:7px;letter-spacing:.12em}.topright{gap:5px}.topright>.muted{max-width:55px;text-align:right;font-size:8px}.wallet{padding:8px 8px;font-size:12px;white-space:nowrap}.layout{display:flex;flex-direction:column;padding:12px;padding-bottom:100px;gap:12px}.side{position:fixed;left:0;right:0;bottom:56px;z-index:30;padding:7px 8px;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin;width:100%;background:#171c22;border-top:1px solid var(--line);box-shadow:0 -5px 18px rgba(0,0,0,.45)}.nav{flex-direction:row;min-width:max-content;width:max-content;gap:5px}.nav .cap{display:none}.nav button{padding:10px 12px;white-space:nowrap;font-size:12px}.nav button[data-view="open"]{background:#3b3322;border:1px solid #8e7544;color:#f0d99f;font-weight:800}.right{display:block}.right .panel{margin-bottom:10px}.metrics{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:21px}.date{display:none}.layout>main>.notice{display:none}.mobileLegal{display:block!important;margin:24px 0 8px;padding:6px 8px;border-top:1px solid var(--line);color:var(--muted);font-size:9px;line-height:1.35;text-align:center;opacity:.72}}
-</style>
-<style id="sharedWalletStyles">#sharedWalletGate{position:fixed;inset:0;z-index:99999;background:rgba(5,8,12,.98);display:none;align-items:flex-start;justify-content:center;padding:12px;overflow-y:auto;-webkit-overflow-scrolling:touch}#sharedWalletCard{width:min(440px,100%);max-height:none;margin:auto 0;background:#14181e;border:1px solid #394553;border-radius:16px;padding:18px;color:#edf1f5;box-shadow:0 20px 70px #0009;overflow:visible}#sharedWalletConflict{display:none}#sharedWalletConflict button{display:block;width:100%;min-height:48px;margin:10px 0;white-space:normal}#sharedWalletCard h2{margin:0 0 8px;font-size:22px}#sharedWalletCard p{color:#aeb8c4;line-height:1.5}#sharedWalletCard input{display:block;width:100%;margin:10px 0;padding:13px;border-radius:8px;border:1px solid #46515e;background:#0b0d10;color:#fff}#sharedWalletCard button{padding:12px 16px;border-radius:8px;background:#d9b66d;color:#111;font-weight:800;margin:8px 8px 0 0}#sharedWalletStatus{font-size:13px;min-height:22px;color:#d9b66d;margin-top:12px}#sharedWalletBadge{position:fixed;right:12px;bottom:12px;z-index:999;background:#20262e;color:#d9b66d;border:1px solid #46515e;border-radius:20px;padding:7px 11px;font-size:11px}</style>
-</head>
-<body>
-<div id="sharedWalletGate"><div id="sharedWalletCard"><h2>Connect your shared wallet</h2><p>Use the same email and password on all your devices. Sign in on your phone first. Its existing balance and bets will be copied into the shared wallet.</p><form id="sharedWalletForm"><input id="sharedWalletEmail" type="email" autocomplete="email" placeholder="Email address" required><input id="sharedWalletPassword" type="password" autocomplete="new-password" placeholder="Create a password (8+ characters)" minlength="8" required><button type="submit">Sign in</button><button type="button" id="sharedWalletCreate">Create account</button><button type="button" id="sharedWalletResend">Resend confirmation</button></form><div id="sharedWalletStatus">Ready to connect.</div><div id="sharedWalletConflict" style="display:none;margin-top:16px;padding:14px;border:1px solid #d9b66d;border-radius:10px"><b>Two different wallets found</b><p id="sharedWalletConflictDetails"></p><p>Choose carefully. The other copy will not be changed until you choose.</p><button type="button" id="keepDeviceWallet">Keep this device's wallet</button><button type="button" id="keepSharedWallet">Use shared wallet</button></div></div></div><div id="sharedWalletBadge">Wallet not connected</div>
-<header class="top"><div><div class="brand">OBSCURE <span>BETS THAT PAY</span></div><div class="sub">PRIVATE SPORTSBOOK SIMULATOR</div></div><div class="topright"><span class="muted">VIRTUAL WALLET</span><div class="wallet" id="topBalance">H$100,000</div></div></header>
-<div class="layout">
-<aside class="side"><nav class="nav">
-<button class="active" data-view="sports">⌂ &nbsp; Sportsbook</button><button data-view="live">◉ &nbsp; Live now</button><div class="cap">MY ACCOUNT</div><button data-view="open">▣ &nbsp; Open bets</button><button data-view="history">◷ &nbsp; Bet history</button><button data-view="stats">▥ &nbsp; Statistics</button><div class="cap">SETTINGS</div><button data-view="manage">⚙ &nbsp; Manage events</button><button data-view="itf">🎾 &nbsp; ITF Tennis</button><button data-view="liveconfig">⌁ &nbsp; Live data setup</button>
-</nav></aside>
-<main>
-<div class="hero"><div><div class="eyebrow">THE PRIVATE BOOK</div><h1 id="pageTitle">Sportsbook</h1></div><div class="date" id="today"></div></div>
-<div class="notice"><b>VIRTUAL SPORTSBOOK</b> — Fixtures and pre-match bookmaker prices load from The Odds API. Verified live scores also carry clearly labelled simulated in-play prices that move with score and clock. These are not bookmaker quotes. ITF feed is optional. No real-money betting.</div>
-<section id="sportsView">
-<div class="metrics">
-<div class="metric"><small>AVAILABLE BALANCE</small><b id="balance">H$100,000</b></div><div class="metric"><small>OPEN STAKES</small><b id="openStake">H$0</b></div><div class="metric"><small>NET P/L</small><b id="profit">H$0</b></div><div class="metric"><small>SETTLED BETS</small><b id="settledCount">0</b></div>
-</div>
-<div class="tabs" id="sportTabs"><button class="tab active" data-sport="all">All sports</button><button class="tab" data-sport="tennis">Tennis</button><button class="tab" data-sport="hockey">Hockey</button><button class="tab" data-sport="soccer">Soccer</button><button class="tab" data-sport="american">NFL</button></div>
-<div class="sectionhead"><h2 id="matchesHeading">Live and upcoming events</h2><button class="smallbtn" id="refreshFeedTop">↻ REFRESH LIVE FEEDS</button></div><div id="feedBanner" class="notice" style="margin-bottom:12px">Live feeds have not been checked yet. Refresh to load real fixtures.</div><div id="matches"></div>
-</section>
-<section id="otherView" class="hidden"></section>
-<div class="mobileLegal" style="display:none">Virtual credits only · Live prices are simulated, not bookmaker quotes.</div>
-</main>
-<aside class="right">
-<div class="panel"><h3>Bet slip <span class="pill" id="slipCount">0</span></h3><div id="slipItems"><div class="slipempty">Select odds to add a pick.</div></div><div id="slipControls" class="hidden"><label class="muted">Stake (H$)</label><input class="stake" id="stake" type="number" min="1" step="1" value="1000"><div class="calc"><span>Combined odds</span><b id="combined">—</b></div><div class="calc"><span>Potential return</span><b id="potential">—</b></div><div class="calc"><span>Potential profit</span><b id="potentialProfit">—</b></div><button class="primary" id="placeBet">PLACE VIRTUAL BET</button></div></div>
-<div class="panel"><h3>House rules</h3><div class="muted">• Starting bankroll: H$100,000<br>• Decimal odds<br>• Singles and accumulators<br>• Stakes are reserved on placement<br>• Settlements update your balance<br>• No real-money deposits or withdrawals</div></div>
-</aside>
-</div>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script>
-// OBSCURE_SHARED_WALLET_V1
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0c1922"><title>Obscure • House Sports</title>
+<style>*{box-sizing:border-box}body{background:#101f2b;color:#f2f7fa;font:15px system-ui;margin:0;--lime:#b9f75d;--mut:#abc1cd;--panel:#1a3040}header{background:#091823;position:sticky;top:0;z-index:4;box-shadow:0 3px 12px #0003}header>div,main{max-width:1200px;margin:auto;padding:16px}.row,nav,.line{display:flex;align-items:center;gap:8px}.row,.line{justify-content:space-between}nav{overflow:auto;scrollbar-width:none}header nav{margin-top:14px}b.logo{font:italic 1000 24px Arial;letter-spacing:-1px;color:var(--lime)}small,.mut,time{color:var(--mut);font-size:12px}button,input{font:inherit;border:0;border-radius:8px;background:#29465a;color:inherit;padding:11px;font-weight:650;cursor:pointer;white-space:nowrap}button:hover{background:#385c72}button:disabled{opacity:.5;cursor:default}nav button{background:transparent;color:var(--mut);font-size:14px}button.on,.go{background:var(--lime);color:#142111}.go:hover{background:#d2ff93}main{display:grid;grid-template-columns:minmax(0,1fr) 314px;gap:20px}section{min-width:0}h1,h2,p{margin:0 0 12px}h1{font-size:26px;letter-spacing:-.8px}h2{font-size:18px}article,aside,dialog,.intro{border-radius:12px;padding:16px;background:var(--panel);margin:0 0 10px}.intro{background:linear-gradient(115deg,#224958,#1d3448);margin-bottom:14px}aside{position:sticky;top:130px;align-self:start;max-height:calc(100vh - 144px);overflow:auto}input{background:#0e202d;min-width:0;width:100%;margin-bottom:10px;cursor:text}#filters{margin:12px 0}#filters button{background:#1a3040}#filters button.on{background:#3c6074;color:white}.line{padding:5px 0;font-weight:630}.score{color:var(--lime);font-size:18px;min-width:20px;text-align:right}.prices{display:flex;gap:6px;margin:9px 0 5px}.prices button{flex:1;min-width:0;text-align:left;display:flex;justify-content:space-between;gap:4px;align-items:center}.prices span{font-size:12px;overflow:hidden;text-overflow:ellipsis}.prices strong,.good{color:var(--lime)}.on strong{color:inherit}.warn{color:#ffcf83}.k{font-size:11px;text-transform:uppercase;letter-spacing:1px;font-weight:750}.live{color:#70f4ce}hr{border:0;border-top:1px solid #ffffff20;margin:14px 0}.fill{width:100%}#msg{line-height:1.6}dialog{color:inherit;margin:auto;width:min(430px,92%);border:1px solid #547084}dialog::backdrop{background:#000a}#quick{display:none}#notice{position:fixed;bottom:85px;left:50%;transform:translateX(-50%);background:#f9e5b7;color:#251e0c;padding:14px;border-radius:10px;z-index:9;width:max-content;max-width:90%}#notice:empty{display:none}.ticket{padding:9px 0;border-bottom:1px solid #ffffff20}#wallet{font-size:13px}#sync{display:block;text-align:right;margin-top:3px}#find{font-weight:400}footer{color:var(--mut);font-size:12px;line-height:1.6;padding:14px 0}#closeSlip{display:none}@media(max-width:780px){main{display:block;padding:12px 12px 90px}header>div{padding:10px 12px}header nav{margin-top:8px}aside{display:none}aside.open{display:block;position:fixed;inset:auto 0 0;z-index:7;max-height:80dvh;margin:0;border:1px solid #4f7184;box-shadow:0 -20vh 40vh #0009}#closeSlip{display:block}#quick:not([hidden]){display:block;position:fixed;bottom:15px;left:4%;width:92%;z-index:5;box-shadow:0 4px 22px #0008}article{padding:12px}.prices button{flex-direction:column;padding:9px 4px}.prices span{max-width:100%}.k{font-size:10px}.logo+small{display:none}h1{font-size:22px}.intro{padding:13px}nav button{padding:10px}#wallet{padding:9px}strong{font-size:15px}}</style>
+<header><div><div class="row"><div><b class="logo">OBSCURE</b> <small class="k"> / House sports</small></div><div><button id="wallet">Wallet</button><small id="sync">Device only</small></div></div><nav id="views"></nav></div></header>
+<main><section><div class="intro"><div class="row"><h1 id="heading">Sportsbook</h1><button id="refresh">↻ Refresh</button></div><div id="msg" class="mut" role="status">Checking scoreboards…</div></div><nav id="filters"></nav><input type="search" id="find" placeholder="Find a player, team or league" aria-label="Search matches"><div id="list"></div><footer>Play money only. H$ has no cash value. Times in Taipei. ESPN scores may be delayed. Bookmaker prices are snapshots from The Odds API. House prices are simulated. Soccer uses regulation time when reported, other leagues include overtime. Tied two-way markets are void. Unverified results stay open.</footer></section>
+<aside id="slip"><div class="row"><h2>Bet slip</h2><button id="closeSlip">Close</button></div><div id="picks"></div><p><label for="stake">Stake · H$</label></p><input id="stake" type="number" inputmode="decimal" min="1" step="1" value="100"><div class="row" id="increments"><button>+100</button><button>+500</button><button>+1000</button><button>Clear</button></div><hr><div id="quote"></div><button id="place" class="fill go">Place virtual bet</button><p></p><small>One selection per match. Multiple selections form an accumulator. Odds lock when your ticket is accepted.</small></aside></main>
+<button id="quick" class="go" hidden>Bet slip</button><div role="status" id="notice"></div>
+<dialog id="login"><div class="row"><h2>Shared wallet</h2><button id="close">×</button></div><p id="acct"></p><form id="auth"><input required type="email" id="email" autocomplete="username" placeholder="Email"><input required type="password" id="pass" autocomplete="current-password" placeholder="Wallet password"><button class="go">Sign in</button> <button type="button" id="join">New account</button></form><button id="logout" hidden>Sign out</button><p></p><small id="authmsg"></small></dialog>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
+'use strict';
 const OBSCURE_SUPABASE_URL='https://ghkmzkikdgdtfmcctzoi.supabase.co';
 const OBSCURE_SUPABASE_KEY='sb_publishable_jnDtGoKcpCI-Zc5yiDblBw_Z8AxVKQz';
-let obscureSupabase=null, obscureUser=null, obscureSyncReady=false, obscureApplyingRemote=false, obscureSyncTimer=null, obscureLastRemoteAt="", obscurePendingLocal=null, obscurePendingRemote=null, obscurePendingTimestamp="", obscureLastSyncedSnapshot="", obscureLocalDirty=false;
-function obscureStatus(msg){const e=document.getElementById('sharedWalletStatus');if(e)e.textContent=msg;}
-async function obscureLoadRemote(){
- const {data,error}=await obscureSupabase.from("house_state").select("state,updated_at").eq("user_id",obscureUser.id).maybeSingle();
- if(error)throw error;
- if(!data){
-  const local=JSON.parse(localStorage.getItem("houseState")||"null")||state;
-  const stamp=new Date().toISOString();
-  const {data:created,error:ie}=await obscureSupabase.from("house_state").insert({user_id:obscureUser.id,state:local,updated_at:stamp}).select("state,updated_at").maybeSingle();
-  if(ie)throw ie;
-  state=created&&created.state?created.state:local;
-  obscureLastRemoteAt=created&&created.updated_at?created.updated_at:stamp;
- }else{
-  state=data.state;
-  obscureLastRemoteAt=data.updated_at||"";
- }
- ensureNextGenEvents();
- obscureApplyingRemote=true;
- localStorage.setItem("houseState",JSON.stringify(state));
- obscureApplyingRemote=false;
- obscureLastSyncedSnapshot=localStorage.getItem("houseState")||"{}";
- obscureLocalDirty=false;
- render();
- return true;
-}
-let obscureWriteBusy=false, obscureWriteAgain=false;
-async function obscureWriteWallet(){
- if(!obscureSyncReady||obscureApplyingRemote||!obscureUser)return;
- if(obscureWriteBusy){obscureWriteAgain=true;return;}
- obscureWriteBusy=true;
- try{
-  const snapshot=localStorage.getItem("houseState")||"{}";
-  const nextState=JSON.parse(snapshot);
-  const stamp=new Date().toISOString();
-  // Atomic compare-and-swap: only update the row version this device last read.
-  const {data,error}=await obscureSupabase.from("house_state")
-   .update({state:nextState,updated_at:stamp})
-   .eq("user_id",obscureUser.id)
-   .eq("updated_at",obscureLastRemoteAt)
-   .select("updated_at")
-   .maybeSingle();
-  if(error)throw error;
-  if(!data){
-   const {data:remote,error:readError}=await obscureSupabase.from("house_state").select("state,updated_at").eq("user_id",obscureUser.id).maybeSingle();
-   if(readError)throw readError;
-   obscurePendingLocal=nextState;
-   obscurePendingRemote=remote&&remote.state?remote.state:null;
-   obscurePendingTimestamp=remote&&remote.updated_at?remote.updated_at:"";
-   obscureLocalDirty=true;
-   obscureStatus("Another device updated the shared wallet first. Your local changes are protected; reload from the shared wallet before continuing.");
-   document.getElementById("sharedWalletConflict").style.display="block";
-   document.getElementById("sharedWalletConflictDetails").textContent="This device has unsynced changes. The shared wallet has a newer version. No overwrite was made.";
-   document.getElementById("sharedWalletGate").style.display="flex";
-   obscureSyncReady=false;
-   return;
-  }
-  obscureLastRemoteAt=data.updated_at||stamp;
-  obscureLastSyncedSnapshot=snapshot;
-  obscureLocalDirty=(localStorage.getItem("houseState")||"{}")!==snapshot;
-  obscureStatus(obscureLocalDirty?"A newer local change is waiting to sync.":"Shared wallet synced.");
- }catch(e){obscureStatus("Wallet sync error: "+e.message);}
- finally{obscureWriteBusy=false;if(obscureWriteAgain){obscureWriteAgain=false;if(obscureSyncReady)obscureWriteWallet();}}
-}
-function obscureQueueSave(){if(!obscureSyncReady||obscureApplyingRemote)return;obscureLocalDirty=true;clearTimeout(obscureSyncTimer);obscureSyncTimer=setTimeout(obscureWriteWallet,500);}
-async function obscureWriteWallet(){
- if(!obscureSyncReady||obscureApplyingRemote||!obscureUser)return;
- if(obscureWriteBusy){obscureWriteAgain=true;return;}
- obscureWriteBusy=true;
- try{
-  const snapshot=localStorage.getItem("houseState")||"{}",stamp=new Date().toISOString();
-  const payload={user_id:obscureUser.id,state:JSON.parse(snapshot),updated_at:stamp};
-  const {error}=await obscureSupabase.from("house_state").upsert(payload,{onConflict:"user_id"});
-  if(error)throw error;
-  obscureLastRemoteAt=stamp;obscureLastSyncedSnapshot=snapshot;
-  obscureLocalDirty=(localStorage.getItem("houseState")||"{}")!==snapshot;
-  obscureStatus(obscureLocalDirty?"A newer local change is waiting to sync.":"Shared wallet synced.");
- }catch(e){obscureStatus("Wallet sync error: "+e.message);}
- finally{obscureWriteBusy=false;if(obscureWriteAgain){obscureWriteAgain=false;obscureWriteWallet();}}
-}
-function obscureQueueSave(){if(!obscureSyncReady||obscureApplyingRemote)return;obscureLocalDirty=true;clearTimeout(obscureSyncTimer);obscureSyncTimer=setTimeout(obscureWriteWallet,500);}
-async function obscurePullWallet(){
- if(!obscureSyncReady||obscureApplyingRemote||!obscureUser||obscureWriteBusy)return;
- try{
-  const {data,error}=await obscureSupabase.from("house_state").select("state,updated_at").eq("user_id",obscureUser.id).maybeSingle();
-  if(error)throw error;
-  if(!data||!data.updated_at||data.updated_at===obscureLastRemoteAt)return;
-  if(obscureLocalDirty||(localStorage.getItem("houseState")||"{}")!==obscureLastSyncedSnapshot){obscureLocalDirty=true;obscurePendingLocal=JSON.parse(localStorage.getItem("houseState")||"{}");obscurePendingRemote=data.state;obscurePendingTimestamp=data.updated_at;obscureStatus("New shared changes found while this device has unsynced changes. Both copies are protected; no overwrite was made.");document.getElementById("sharedWalletConflict").style.display="block";document.getElementById("sharedWalletConflictDetails").textContent="This device has unsynced changes and the shared wallet has also changed. Please do not choose either copy until we reconcile them.";document.getElementById("sharedWalletGate").style.display="flex";return;}
-  obscureLastRemoteAt=data.updated_at;
-  obscureApplyingRemote=true;
-  state=data.state;
-  ensureNextGenEvents();
-  localStorage.setItem("houseState",JSON.stringify(state));
-  obscureApplyingRemote=false;
-  render();
-  obscureStatus("Shared wallet updated from another device.");
- }catch(e){obscureApplyingRemote=false;obscureStatus("Wallet refresh error: "+e.message);}
-}
-async function obscureConnect(session){obscureUser=session.user;try{let loaded;const localRecovery=JSON.parse(localStorage.getItem("houseState")||"null");const recoveryRequested=new URLSearchParams(location.search).get("restoreOriginalPhone")==="1";const hasTargetBet=localRecovery&&Array.isArray(localRecovery.bets)&&localRecovery.bets.some(b=>Math.abs(Number(b.stake||0)-20000)<0.01);const hasOriginalBalance=localRecovery&&Math.abs(Number(localRecovery.balance)-81310.6)<1;if(recoveryRequested&&hasOriginalBalance&&hasTargetBet){obscureStatus("Verifying original phone wallet and protecting the H$20,000 open bet...");const {error}=await obscureSupabase.from("house_state").upsert({user_id:obscureUser.id,state:localRecovery,updated_at:new Date().toISOString()},{onConflict:"user_id"});if(error)throw error;state=localRecovery;ensureNextGenEvents();obscureLastRemoteAt=new Date().toISOString();obscureApplyingRemote=true;localStorage.setItem("houseState",JSON.stringify(state));obscureApplyingRemote=false;loaded=true;obscureStatus("Original phone wallet safely copied to shared storage.");}else{loaded=await obscureLoadRemote();}if(loaded===false)return;obscureSyncReady=true;
-  if(new URLSearchParams(location.search).get("setBankroll")==="250000"){
-   obscureStatus("Setting shared wallet to H$250,000...");
-   state.balance=250000;
-   const walletSnapshot=JSON.stringify(state),walletStamp=new Date().toISOString();
-   const {error:bankrollWriteError}=await obscureSupabase.from("house_state").upsert({user_id:obscureUser.id,state:JSON.parse(walletSnapshot),updated_at:walletStamp},{onConflict:"user_id"});
-   if(bankrollWriteError)throw bankrollWriteError;
-   const {data:bankrollCheck,error:bankrollCheckError}=await obscureSupabase.from("house_state").select("state,updated_at").eq("user_id",obscureUser.id).maybeSingle();
-   if(bankrollCheckError)throw bankrollCheckError;
-   if(!bankrollCheck||Number(bankrollCheck.state&&bankrollCheck.state.balance)!==250000)throw new Error("Shared balance verification did not match H$250,000.");
-   obscureApplyingRemote=true;localStorage.setItem("houseState",walletSnapshot);obscureApplyingRemote=false;
-   clearTimeout(obscureSyncTimer);obscureLastRemoteAt=bankrollCheck.updated_at||walletStamp;obscureLastSyncedSnapshot=walletSnapshot;obscureLocalDirty=false;
-   history.replaceState({},document.title,location.pathname+location.hash);
-   obscureStatus("Verified: shared balance is H$250,000.");
-  }
-  document.getElementById("sharedWalletGate").style.display="none";document.getElementById("sharedWalletBadge").textContent="Shared wallet connected";
- setInterval(()=>{if(!document.hidden)obscurePullWallet();},2000);
-  document.addEventListener("visibilitychange",()=>{if(!document.hidden)obscurePullWallet();});
-}catch(e){obscureStatus("Database connection error: "+e.message);}}
-async function obscureAuth(mode){const email=document.getElementById("sharedWalletEmail").value.trim(),password=document.getElementById("sharedWalletPassword").value;if(!email||password.length<8){obscureStatus("Enter your email and a password of at least 8 characters.");return;}obscureStatus(mode==="signup"?"Creating account...":"Signing in...");const r=mode==="signup"?await obscureSupabase.auth.signUp({email,password,options:{emailRedirectTo:"https://ricklynn1-cell.github.io/Obscure-tennis/"}}):await obscureSupabase.auth.signInWithPassword({email,password});if(r.error){obscureStatus(r.error.message);return;}if(mode==="signup"&&!r.data.session){obscureStatus("Check your email for a confirmation link, then return and sign in.");return;}if(r.data.session)await obscureConnect(r.data.session);}
-function obscureInit(){if(!window.supabase||!window.supabase.createClient){obscureStatus("Connection library did not load. Refresh this page.");return;}obscureSupabase=window.supabase.createClient(OBSCURE_SUPABASE_URL,OBSCURE_SUPABASE_KEY,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true,storage:window.localStorage,storageKey:"obscure-bets-auth"}});
- document.getElementById("sharedWalletForm").addEventListener("submit",e=>{e.preventDefault();obscureAuth("signin");});document.getElementById("sharedWalletCreate").addEventListener("click",()=>obscureAuth("signup"));
- document.getElementById("keepDeviceWallet").addEventListener("click",async()=>{if(!obscurePendingLocal)return;obscureStatus("Safely copying this device's wallet to shared storage...");const {error}=await obscureSupabase.from("house_state").upsert({user_id:obscureUser.id,state:obscurePendingLocal,updated_at:new Date().toISOString()},{onConflict:"user_id"});if(error){obscureStatus("Could not save this wallet: "+error.message);return;}state=obscurePendingLocal;localStorage.setItem("houseState",JSON.stringify(state));obscureLastRemoteAt=new Date().toISOString();obscureSyncReady=true;render();document.getElementById("sharedWalletGate").style.display="none";document.getElementById("sharedWalletBadge").textContent="Shared wallet connected";});
- document.getElementById("keepSharedWallet").addEventListener("click",()=>{if(!obscurePendingRemote)return;obscureApplyingRemote=true;state=obscurePendingRemote;ensureNextGenEvents();localStorage.setItem("houseState",JSON.stringify(state));obscureApplyingRemote=false;obscureSyncReady=true;obscureLastRemoteAt=obscurePendingTimestamp;render();document.getElementById("sharedWalletGate").style.display="none";document.getElementById("sharedWalletBadge").textContent="Shared wallet connected";});document.getElementById("sharedWalletResend").addEventListener("click",async()=>{const email=document.getElementById("sharedWalletEmail").value.trim();if(!email){obscureStatus("Enter your email address first.");return;}obscureStatus("Sending a fresh confirmation email...");const {error}=await obscureSupabase.auth.resend({type:"signup",email,options:{emailRedirectTo:"https://ricklynn1-cell.github.io/Obscure-tennis/"}});obscureStatus(error?("Could not resend: "+error.message):"A fresh confirmation email has been requested. Use the newest email only.");});
- const originalSet=localStorage.setItem.bind(localStorage);localStorage.setItem=function(k,v){originalSet(k,v);if(k==="houseState")obscureQueueSave();};
- document.getElementById("sharedWalletGate").style.display="none";obscureSupabase.auth.getSession().then(({data,error})=>{if(error){document.getElementById("sharedWalletGate").style.display="flex";obscureStatus("Please sign in again: "+error.message);}else if(data.session)obscureConnect(data.session);else{document.getElementById("sharedWalletGate").style.display="flex";obscureStatus("Sign in once to connect this device. Your session will be remembered.");}}).catch(e=>{document.getElementById("sharedWalletGate").style.display="flex";obscureStatus("Sign-in check failed: "+e.message);});
-}
-const seed=[
-{id:'t1',sport:'tennis',league:'ATP · EXHIBITION',status:'UPCOMING · DEMO',time:'Today · 19:30',a:'Player A',b:'Player B',markets:[['Player A',1.72],['Player B',2.12]],type:'two'},
-{id:'t2',sport:'tennis',league:'WTA · EXHIBITION',status:'LIVE · DEMO',time:'Set 2 · 3–2',a:'Player C',b:'Player D',score:'1–0 sets',markets:[['Player C',1.48],['Player D',2.65]],type:'two'},
-{id:'h1',sport:'hockey',league:'NHL · SAMPLE EVENT',status:'LIVE · DEMO',time:'2nd period · 08:42',a:'North City',b:'Lake Wolves',score:'2–1',markets:[['North City',1.66],['Draw',4.20],['Lake Wolves',3.75]],type:'three'},
-{id:'h2',sport:'hockey',league:'NHL · SAMPLE EVENT',status:'UPCOMING · DEMO',time:'Today · 22:00',a:'Metro Bears',b:'Harbour Kings',markets:[['Metro Bears',1.91],['Harbour Kings',1.91]],type:'two'},
-{id:'s1',sport:'soccer',league:'PREMIER LEAGUE · SAMPLE',status:'LIVE · DEMO',time:'2nd half · 63′',a:'London FC',b:'Manchester Rovers',score:'1–1',markets:[['London FC',2.45],['Draw',2.20],['Manchester Rovers',3.10]],type:'three'},
-{id:'s2',sport:'soccer',league:'CHAMPIONS LEAGUE · SAMPLE',status:'UPCOMING · DEMO',time:'Today · 20:00',a:'Royal Madrid',b:'Milan Red',markets:[['Royal Madrid',1.85],['Draw',3.55],['Milan Red',4.10]],type:'three'},
-{id:'n1',sport:'american',league:'NFL · SAMPLE EVENT',status:'UPCOMING · DEMO',time:'Sunday · 16:25',a:'Bay City',b:'Capital Hawks',markets:[['Bay City',1.80],['Capital Hawks',2.05]],type:'two'}
-];
-let state=JSON.parse(localStorage.getItem('houseState')||'null')||{balance:100000,initial:100000,bets:[],slip:[],events:seed};
-// Remove the previous release's fictional sample fixtures. User-created manual events are retained.
-state.events=(state.events||[]).filter(e=>String(e.id).startsWith('m')||String(e.id).startsWith('itf_')||String(e.id).startsWith('nextgen_')||String(e.id).startsWith('tennis_'));
-function ensureNextGenEvents(){if(!state||!Array.isArray(state.events))return;const matches=[{id:'nextgen_2026_landaluce_sakamoto',sport:'tennis',league:'ATP · NEXT GEN FINALS · SEMIFINAL',status:'UPCOMING · NEXT GEN',time:'Sun 13 Dec · 02:00 Taipei (19:00 CET)',a:'Martin Landaluce',b:'Rei Sakamoto',markets:[['Martin Landaluce',1.61],['Rei Sakamoto',2.38]],type:'two',priceType:'SIMULATED PRACTICE PRICES'},{id:'nextgen_2026_kumstat_blanch',sport:'tennis',league:'ATP · NEXT GEN FINALS · SEMIFINAL',status:'UPCOMING · NEXT GEN',time:'Sun 13 Dec · 03:30 Taipei (20:30 CET)',a:'Jan Kumstat',b:'Darwin Blanch',markets:[['Jan Kumstat',1.48],['Darwin Blanch',3.00]],type:'two',priceType:'SIMULATED PRACTICE PRICES'}];for(const m of matches)if(!state.events.some(e=>e.id===m.id))state.events.push(m);}
-ensureNextGenEvents();
-// Finish previously verified results left waiting for the old manual settlement button.
-for(const b of (state.bets||[])){
-  if(b.settlementState==='pending'&&['Won','Lost'].includes(b.status)){
-    if(b.status==='Won')state.balance+=Number(b.return)||0;
-    b.settlementState='settled';
-    b.pnl=b.status==='Won'?(Number(b.return)-Number(b.stake)):-Number(b.stake);
-    b.settlementNote='Automatically settled · previously verified final result';
-    b.settledAt=b.settledAt||new Date().toISOString();
-  }
-}
-localStorage.setItem('houseState',JSON.stringify(state));
-let feedState='Not checked yet', lastFeedAt=null, feedErrors=[], feedBusy=false;
-function updateFeedBanner(){
-  const el=document.getElementById('feedBanner');
-  if(!el)return;
-  const stamp=lastFeedAt?' · Last checked '+new Date(lastFeedAt).toLocaleTimeString():'';
-  el.textContent=feedState+stamp;
-  if(feedErrors.length){
-    el.textContent=feedState+stamp;
-    el.title=feedErrors.join(' | ');
-  }else{
-    el.removeAttribute('title');
-  }
-}
-
-let activeSport='all',view='sports';
-const fmt=n=>String.fromCharCode(72,36)+Math.round(n).toLocaleString();
-function save(){localStorage.setItem('houseState',JSON.stringify(state));render()}
-function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function render(){document.getElementById('balance').textContent=fmt(state.balance);document.getElementById('topBalance').textContent=fmt(state.balance);let open=state.bets.filter(x=>x.status==='Open');document.getElementById('openStake').textContent=fmt(open.reduce((a,b)=>a+b.stake,0));let settled=state.bets.filter(x=>x.status!=='Open');document.getElementById('settledCount').textContent=settled.length;document.getElementById('profit').textContent=fmt(settled.reduce((a,b)=>a+(b.pnl||0),0));document.getElementById('profit').className=settled.reduce((a,b)=>a+(b.pnl||0),0)>=0?'positive':'';document.getElementById('today').textContent=new Date().toLocaleDateString(undefined,{weekday:'long',month:'short',day:'numeric',year:'numeric'});renderSlip();if(view==='sports'||view==='live')renderMatches();else renderOther()}
-function renderMatches(){
-  const verifiedLive=e=>{const age=Date.now()-new Date(e.scoreUpdatedAt||'').getTime();return e.status==='LIVE · SCORE VERIFIED'&&Boolean(e.score)&&Boolean(e.periodClock)&&Number.isFinite(age)&&age>=-60000&&age<=10*60*1000;};
-  let list=state.events.filter(e=>(activeSport==='all'||e.sport===activeSport)&&(view!=='live'||verifiedLive(e))).sort((a,b)=>(verifiedLive(b)?1:0)-(verifiedLive(a)?1:0));
-  document.getElementById('matchesHeading').textContent=view==='live'?'Live matches · verified scores only':'Live and upcoming events';
-  document.getElementById('matches').innerHTML=list.length?list.map(e=>{
-    const verified=verifiedLive(e),itfLive=e.status==='LIVE · ITF FEED'&&Boolean(e.score),live=verified||itfLive;
-    const staleLive=e.status==='LIVE · SCORE VERIFIED'&&!verified;
-    const finished=String(e.status||'').startsWith('FINISHED'),passed=String(e.status||'').startsWith('START TIME PASSED');
-    const label=verified?'LIVE · SCORE VERIFIED':itfLive?'LIVE · ITF FEED':staleLive?'STALE SCORE · NOT LIVE':finished?'FINAL':passed?'START TIME PASSED · SCORE UNVERIFIED':'UPCOMING';
-    const clock=verified?(e.periodClock||'Clock unavailable'):itfLive?(e.time||'In progress'):staleLive?'':(e.time||'');
-    const score=(verified||itfLive||finished)&&e.score?'<div style="font-size:22px;font-weight:900;color:var(--gold);margin-top:5px">'+esc(e.score)+'</div>':'';
-    const priceNote=e.priceType?'<div class="muted" style="color:var(--gold)">' + esc(e.priceType) + '</div>':'';const feed=verified?'<div class="muted">Score feed: ESPN</div><div class="muted" style="color:var(--gold)">SIMULATED IN-PLAY PRICES</div><div class="muted">Updated '+(e.scoreUpdatedAt?new Date(e.scoreUpdatedAt).toLocaleTimeString('en-GB',{timeZone:'Asia/Taipei',hour:'2-digit',minute:'2-digit',second:'2-digit'})+' Taipei':'time unavailable')+'</div>':itfLive?'<div class="muted">Score feed: ITF provider</div>':'';
-    const watch=e.watchUrl?'<div style="margin-top:6px"><a href="'+esc(e.watchUrl)+'" target="_blank" rel="noopener" style="color:var(--gold);font-weight:800">▶ WATCH / VIDEO</a></div>':'';
-    return `<div class="card match"><div class="matchtop"><div><div class="league">${esc(e.league||'SPORT')} · ${esc(String(e.sport||'').toUpperCase())}</div><div class="teams">${esc(e.a||'Home')} <span style="color:#65717e;font-weight:400">vs</span> ${esc(e.b||'Away')}</div>${score}<div class="muted" style="margin-top:3px">${esc(clock)}</div></div><div style="text-align:right"><div class="${live?'live':'muted'}">${label}</div>${feed}${priceNote}${watch}</div></div><div class="market">${e.markets&&e.markets.length&&!staleLive?e.markets.map((m,i)=>{let key=e.id+'|'+i,selected=state.slip.some(p=>p.key===key);return `<button class="odd ${selected?'selected':''}" data-pick="${esc(key)}"><small>${esc(m[0])}</small><strong>${Number(m[1]).toFixed(2)}</strong></button>`}).join(''):'<div class="muted" style="grid-column:1/-1;padding:8px 2px">No bookmaker odds available.</div>'}</div></div>`;
-  }).join(''):'<div class="empty">No matches currently have a verified live score and period clock. This view will not show games that have merely passed their start time.</div>';
-}
-function renderSlip(){let box=document.getElementById('slipItems'),ctrl=document.getElementById('slipControls');document.getElementById('slipCount').textContent=state.slip.length;if(!state.slip.length){box.innerHTML='<div class="slipempty">Select odds to add a pick.</div>';ctrl.classList.add('hidden');return}ctrl.classList.remove('hidden');box.innerHTML=state.slip.map(p=>`<div class="pick"><button class="remove" data-remove="${esc(p.key)}">×</button><div class="picktitle">${esc(p.selection)}</div><div class="pickmeta">${esc(p.a)} vs ${esc(p.b)} · ${esc(p.sport.toUpperCase())}</div><b style="color:var(--gold)">${p.odds.toFixed(2)}</b></div>`).join('');let combined=state.slip.reduce((a,p)=>a*p.odds,1),stake=Math.max(0,Number(document.getElementById('stake').value)||0);document.getElementById('combined').textContent=combined.toFixed(2);document.getElementById('potential').textContent=fmt(stake*combined);document.getElementById('potentialProfit').textContent=fmt(stake*(combined-1));document.getElementById('placeBet').disabled=stake<=0||stake>state.balance}
-function betCurrentEvent(p){
-  const events=state.events||[];
-  const norm=s=>String(s||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]/g,'');
-  const sameTeams=e=>e.sport===p.sport&&((norm(e.a)===norm(p.a)&&norm(e.b)===norm(p.b))||(norm(e.a)===norm(p.b)&&norm(e.b)===norm(p.a)));
-  // Prefer the live/final score feed over the original bookmaker fixture with the same event ID.
-  return events.find(e=>sameTeams(e)&&(/^(LIVE · SCORE VERIFIED|FINISHED · ESPN|FINAL)/.test(String(e.status||''))&&e.score))
-    ||events.find(e=>e.id===p.eventId)
-    ||events.find(sameTeams);
-}
-function resolveVerifiedBetResults(){
-  let changed=false;
-  const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]/g,'');
-  for(const b of (state.bets||[])){
-    if(b.status!=='Open'||!Array.isArray(b.picks)||!b.picks.length)continue;
-    const outcomes=[];
-    for(const p of b.picks){
-      const ev=betCurrentEvent(p);
-      if(!ev||!/^FINISHED · ESPN$/.test(String(ev.status||''))||!ev.score){outcomes.push(null);continue;}
-      const nums=String(ev.score).match(/^\s*(\d+)\s*[–-]\s*(\d+)\s*$/);
-      if(!nums){outcomes.push(null);continue;}
-      const home=Number(nums[1]),away=Number(nums[2]),winner=home===away?'Draw':home>away?ev.a:ev.b;
-      const sel=norm(p.selection),sh=sel===norm(ev.a),sa=sel===norm(ev.b);
-      if(sel==='draw'||sel==='tie'){outcomes.push(winner==='Draw');continue;}
-      if(!sh&&!sa){outcomes.push(null);continue;}
-      outcomes.push((sh&&winner===ev.a)||(sa&&winner===ev.b));
-    }
-    if(outcomes.length&&outcomes.every(x=>x!==null)){
-      b.status=outcomes.every(Boolean)?'Won':'Lost';
-      b.settlementState='settled';
-      const won=b.status==='Won';
-      if(won)state.balance+=Number(b.return)||0;
-      b.pnl=won?(Number(b.return)-Number(b.stake)):-Number(b.stake);
-      b.settlementNote='Automatically settled · verified ESPN final result';
-      b.resultVerifiedAt=new Date().toISOString();
-      b.settledAt=b.resultVerifiedAt;
-      changed=true;
-    }
-  }
-  if(changed)localStorage.setItem('houseState',JSON.stringify(state));
-  return changed;
-}
-function betEventInfo(p){
-  const ev=betCurrentEvent(p);
-  if(!ev)return (p.league||p.sport||'').toUpperCase()+' · Live feed match not currently available';
-  return [ev.league,ev.status,ev.periodClock||ev.time].filter(Boolean).join(' · ');
-}
-function renderOther(){let el=document.getElementById('otherView'),open=state.bets.filter(b=>b.status==='Open'||b.settlementState==='pending'),settled=state.bets.filter(b=>b.status!=='Open'&&b.settlementState!=='pending');if(view==='open'||view==='history'){let arr=view==='open'?open:state.bets.slice().reverse();el.innerHTML=`<div class="sectionhead"><h2>${view==='open'?'Open bets':'Bet history'}</h2><span class="muted">${arr.length} records</span></div>${view==='open'?'<div class="notice">Verified final results are settled automatically and winnings are credited to your wallet.</div>':''}${arr.length?arr.map(b=>`<div class="card" style="padding:13px;margin-bottom:9px"><div class="historyrow" style="border:0;padding:0"><b>${b.picks.map(p=>esc(p.selection)).join(' + ')}</b><span class="pill ${b.status.toLowerCase()}">${b.status}</span></div>${b.picks.map(p=>{const ev=betCurrentEvent(p),live=ev&&(ev.status==='LIVE · SCORE VERIFIED'||ev.status==='LIVE · ITF FEED'),finished=ev&&(/^(FINISHED · ESPN|FINAL)/.test(String(ev.status||''))),score=(live||finished)&&ev.score?'<div style="font-size:20px;font-weight:900;color:var(--gold);margin:5px 0">Final score: '+esc(ev.score)+'</div>':'',parts=finished&&ev.score?String(ev.score).split(/[–-]/).map(Number):[],winner=finished&&parts.length===2&&Number.isFinite(parts[0])&&Number.isFinite(parts[1])?(parts[0]===parts[1]?'Draw':parts[0]>parts[1]?ev.a:ev.b):'',progress=live?(ev.periodClock||ev.time||'In progress'):(ev?betEventInfo(p):'Live progress unavailable · '+(p.league||p.sport||'Match'));return '<div class="card" style="padding:10px;margin:8px 0;background:var(--panel2,#101820)"><b style="display:block;font-size:16px">'+esc(p.a)+' vs '+esc(p.b)+'</b><div class="muted" style="margin-top:4px">'+esc(ev?ev.league:(p.league||p.sport||''))+' · '+esc(p.selection)+'</div>'+score+(winner?'<div style="font-weight:900;color:var(--green);margin:4px 0">Winner: '+esc(winner)+'</div>':'')+'<div class="muted">'+esc(progress)+'</div></div>'}).join('')}<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:10px 0"><div class="metric"><small>YOUR STAKE</small><b>${fmt(b.stake)}</b></div><div class="metric"><small>ODDS</small><b>${b.odds.toFixed(2)}</b></div><div class="metric"><small>POTENTIAL RETURN</small><b>${fmt(b.return)}</b></div><div class="metric"><small>PLACED</small><b>${new Date(b.created).toLocaleString()}</b></div></div>${b.settlementState==='pending'?`<div class="notice" style="margin:8px 0">${b.status==='Won'?'WIN CONFIRMED · Potential return '+fmt(b.return):'LOSS CONFIRMED · No return'} · Wallet unchanged</div><button class="smallbtn" data-settle="${b.id}">Settle bet</button>`:b.status==='Open'?`<div class="muted" style="margin-top:8px">Awaiting verified final result. No wallet change.</div>`:`<div class="${b.pnl>=0?'positive':'negative'}" style="font-weight:800">${b.pnl>=0?'+':''}${fmt(b.pnl)} net · ${b.settlementNote||'Settled'}</div>`}</div>`).join(''):'<div class="empty">Nothing here yet.</div>'}`}else if(view==='stats'){let wins=settled.filter(b=>b.status==='Won').length,loss=settled.filter(b=>b.status==='Lost').length,staked=settled.reduce((a,b)=>a+b.stake,0),pnl=settled.reduce((a,b)=>a+(b.pnl||0),0);el.innerHTML=`<div class="sectionhead"><h2>Performance</h2><span class="muted">Since launch</span></div><div class="metrics"><div class="metric"><small>WIN RATE</small><b>${settled.length?(wins/settled.length*100).toFixed(1)+'%':'—'}</b></div><div class="metric"><small>WINS</small><b>${wins}</b></div><div class="metric"><small>LOSSES</small><b>${loss}</b></div><div class="metric"><small>ROI</small><b class="${pnl>=0?'positive':'negative'}">${staked?(pnl/staked*100).toFixed(1)+'%':'—'}</b></div></div><div class="card" style="padding:16px"><div class="calc"><span>Starting bankroll</span><b>${fmt(state.initial)}</b></div><div class="calc"><span>Current balance</span><b>${fmt(state.balance)}</b></div><div class="calc"><span>Settled net P/L</span><b class="${pnl>=0?'positive':'negative'}">${fmt(pnl)}</b></div><div class="calc"><span>Total settled stakes</span><b>${fmt(staked)}</b></div></div>`}else if(view==='itf'){el.innerHTML=`<div class="sectionhead"><h2>ITF World Tennis Tour</h2><span class="pill open">Free scores feed</span></div>
-<div class="notice">ITF live and upcoming fixtures are sourced from Live Tennis API's free tier. Match-winner bookmaker odds are not included in its free plan. You can add your own virtual house prices to make practice bets.</div>
-<div class="card" style="padding:15px;margin-bottom:12px">
-<h3>Connect free ITF scores</h3><p class="muted">Get a free API key (no card) from Live Tennis API, then paste it below. The key stays in this browser's local storage and is sent directly to the data provider.</p>
-<p><a href="https://livetennisapi.com/subscribe/free" target="_blank" rel="noopener" style="color:var(--gold)">Get a free API key ↗</a> · <a href="https://docs.livetennisapi.com/live-scores.html" target="_blank" rel="noopener" style="color:var(--gold)">API documentation ↗</a></p>
-<input id="itfKey" class="stake" type="password" autocomplete="off" placeholder="Paste free API key">
-<div style="display:flex;gap:8px;flex-wrap:wrap"><button class="smallbtn" id="saveItfKey">SAVE KEY</button><button class="smallbtn" id="loadItf">LOAD ITF MATCHES</button><button class="smallbtn" id="clearItfKey">CLEAR KEY</button></div>
-<div id="itfStatus" class="muted" style="margin-top:10px">${itfStatusText()}</div>
-</div>
-<div class="tabs" id="itfFilters"><button class="tab" data-itf-status="live">Live now</button><button class="tab active" data-itf-status="upcoming">Upcoming</button><button class="tab" data-itf-status="all">All loaded</button></div>
-<div class="tabs" id="itfTierFilters"><button class="tab active" data-itf-tier="all">All ITF</button><button class="tab" data-itf-tier="itf_m15">M15</button><button class="tab" data-itf-tier="itf_m25">M25</button><button class="tab" data-itf-tier="itf_w15">W15</button><button class="tab" data-itf-tier="itf_w35">W35</button><button class="tab" data-itf-tier="itf_w50">W50</button><button class="tab" data-itf-tier="itf_w75">W75</button><button class="tab" data-itf-tier="itf_w100">W100</button></div>
-<div id="itfMatches">${itfMarkup()}</div>
-<div class="muted" style="margin-top:10px">Free plan limits: 30 requests/minute and 100/day. This page only fetches when you press Load ITF Matches. Odds on this page are manually entered virtual prices, not bookmaker quotes.</div>`}else if(view==='liveconfig'){el.innerHTML=`<div class="sectionhead"><h2>Free live data</h2><span class="pill open">No subscription</span></div><div class="notice">Feed status: ${esc(feedState)}${lastFeedAt?' · Last checked '+new Date(lastFeedAt).toLocaleTimeString():''}</div><div class="card" style="padding:16px"><h3>Public sports feed</h3><p class="muted">Uses The Odds API to retrieve bookmaker head-to-head prices for ATP, WTA, NHL, Premier League and NFL. The API key is kept in GitHub Actions secrets and never placed in this public page.</p><div class="historyrow"><b>Cost</b><span>H$0 / $0</span></div><div class="historyrow"><b>Refresh</b><span>Scheduled every 8 hours</span></div><div class="historyrow"><b>Provider cache</b><span>Up to 60 seconds</span></div><div class="historyrow"><b>Odds</b><span>Best listed bookmaker price when available</span></div><p class="muted">Prices are genuine bookmaker quotes from the providers returned by the API, not guaranteed to be available for every event. The displayed price is the best returned quote for each selection, not necessarily a price available in your jurisdiction. No bookmaker quote means no odds are shown.</p><p><a href="https://the-odds-api.com/liveapi/guides/v4/" target="_blank" rel="noopener" style="color:var(--gold)">The Odds API documentation ↗</a></p><button class="primary" id="refreshFeed">REFRESH BOOKMAKER ODDS</button></div>`}else if(view==='manage'){el.innerHTML=`<div class="sectionhead"><h2>Manage demo events</h2><span class="muted">Add a fixture and its prices</span></div><div class="card" style="padding:16px"><form id="eventForm"><div class="muted">SPORT</div><select name="sport" class="stake"><option value="tennis">Tennis</option><option value="hockey">Hockey</option><option value="soccer">Soccer</option><option value="american">NFL</option></select><input name="league" class="stake" placeholder="Competition / league" required><input name="a" class="stake" placeholder="Competitor / team A" required><input name="b" class="stake" placeholder="Competitor / team B" required><input name="oddsA" class="stake" type="number" min="1.01" step=".01" placeholder="Odds for A" required><input name="oddsB" class="stake" type="number" min="1.01" step=".01" placeholder="Odds for B" required><input name="draw" class="stake" type="number" min="1.01" step=".01" placeholder="Draw odds (optional; soccer/hockey)"><select name="status" class="stake"><option>UPCOMING · MANUAL</option><option>LIVE · MANUAL</option></select><button class="primary">ADD EVENT</button></form></div><div class="sectionhead"><h2>Current event list</h2></div>${state.events.map(e=>`<div class="historyrow"><span>${esc(e.a)} vs ${esc(e.b)} <span class="muted">(${e.sport})</span></span><button class="smallbtn" data-deleteevent="${e.id}">Remove</button></div>`).join('')}`} }
-document.addEventListener('click',e=>{let nav=e.target.closest('[data-view]');if(nav){view=nav.dataset.view;document.querySelectorAll('.nav button[data-view]').forEach(b=>b.classList.toggle('active',b===nav));document.getElementById('sportsView').classList.toggle('hidden',!['sports','live'].includes(view));document.getElementById('otherView').classList.toggle('hidden',['sports','live'].includes(view));document.getElementById('pageTitle').textContent=({sports:'Sportsbook',live:'Live now',open:'Open bets',history:'Bet history',stats:'Statistics',manage:'Manage events',liveconfig:'Live data setup',itf:'ITF Tennis'})[view];render();if(view==='itf')renderItfPage();return}let tab=e.target.closest('[data-sport]');if(tab){activeSport=tab.dataset.sport;document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b===tab));renderMatches();return}let pick=e.target.closest('[data-pick]');if(pick){let [id,ix]=pick.dataset.pick.split('|'),ev=state.events.find(x=>x.id===id),m=ev.markets[Number(ix)],key=pick.dataset.pick,idx=state.slip.findIndex(p=>p.key===key);if(idx>=0)state.slip.splice(idx,1);else{state.slip=state.slip.filter(p=>!p.key.startsWith(id+'|'));state.slip.push({key,eventId:id,selection:m[0],odds:Number(m[1]),a:ev.a,b:ev.b,sport:ev.sport})}save();return}let rem=e.target.closest('[data-remove]');if(rem){state.slip=state.slip.filter(p=>p.key!==rem.dataset.remove);save();return}let settle=e.target.closest('[data-settle]');if(settle){let b=state.bets.find(x=>x.id===settle.dataset.settle);if(!b||b.settlementState!=='pending'||!['Won','Lost'].includes(b.status))return;const won=b.status==='Won';if(won)state.balance+=Number(b.return)||0;b.settlementState='settled';b.settledAt=new Date().toISOString();b.pnl=won?(Number(b.return)-Number(b.stake)):-Number(b.stake);b.settlementNote='User approved · '+(won?'WIN RETURN CREDITED':'LOSS RECORDED');save();return}let del=e.target.closest('[data-deleteevent]');if(del){if(state.bets.some(b=>b.status==='Open'&&b.picks.some(p=>p.eventId===del.dataset.deleteevent))){alert('This event is linked to an open bet. Settle that bet first.');return}state.events=state.events.filter(x=>x.id!==del.dataset.deleteevent);save()}});
-document.getElementById('stake').addEventListener('input',renderSlip);
-document.getElementById('placeBet').addEventListener('click',()=>{let stake=Number(document.getElementById('stake').value),odds=state.slip.reduce((a,p)=>a*p.odds,1);if(!Number.isFinite(stake)||stake<=0||stake>state.balance)return;let picks=JSON.parse(JSON.stringify(state.slip)).map(p=>{const ev=betCurrentEvent(p);return {...p,league:ev?.league||'',placedScore:ev?.score||'',placedClock:ev?.periodClock||ev?.time||'',placedStatus:ev?.status||''}});state.balance-=stake;state.bets.push({id:'B'+Date.now(),picks,stake,odds,return:stake*odds,status:'Open',created:new Date().toISOString()});state.slip=[];save()});
-document.addEventListener('submit',e=>{if(e.target.id!=='eventForm')return;e.preventDefault();let f=new FormData(e.target),sport=f.get('sport'),markets=[[f.get('a'),Number(f.get('oddsA'))],[f.get('b'),Number(f.get('oddsB'))]],draw=Number(f.get('draw'));if(draw>1)markets.splice(1,0,['Draw',draw]);state.events.push({id:'m'+Date.now(),sport,league:f.get('league'),status:f.get('status'),time:'Manual fixture',a:f.get('a'),b:f.get('b'),markets,type:markets.length===3?'three':'two'});save();e.target.reset();});
-// Explicit controls: attach handlers directly so navigation and sport filters never depend on delegated click bubbling.
-document.querySelectorAll('.nav button[data-view]').forEach(btn=>btn.addEventListener('click',()=>{
-  view=btn.dataset.view;
-  document.querySelectorAll('.nav button[data-view]').forEach(b=>b.classList.toggle('active',b===btn));
-  document.getElementById('sportsView').classList.toggle('hidden',!['sports','live'].includes(view));
-  document.getElementById('otherView').classList.toggle('hidden',['sports','live'].includes(view));
-  document.getElementById('pageTitle').textContent=({sports:'Sportsbook',live:'Live now',open:'Open bets',history:'Bet history',stats:'Statistics',manage:'Manage events',liveconfig:'Live data setup',itf:'ITF Tennis'})[view]||'Sportsbook';
-  render();if(view==='itf')renderItfPage();
-}));
-document.querySelectorAll('#sportTabs button[data-sport]').forEach(btn=>btn.addEventListener('click',()=>{
-  activeSport=btn.dataset.sport;
-  document.querySelectorAll('#sportTabs button[data-sport]').forEach(b=>b.classList.toggle('active',b===btn));
-  renderMatches();
-}));
-
-
-// Free public feed integration. No API key, paid plan, or bookmaker account.
-// Automatic public scoreboards. ESPN's public JSON scoreboards require no key.
-// Practice prices are deliberately simulated; they are not bookmaker quotes.
-const ESPN_FEEDS=[
-  {sport:'tennis',league:'ATP',url:'https://site.api.espn.com/apis/site/v2/sports/tennis/atp/scoreboard?limit=100'},
-  {sport:'tennis',league:'WTA',url:'https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard?limit=100'},
-  {sport:'hockey',league:'NHL',url:'https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?limit=100'},
-  {sport:'soccer',league:'Premier League',url:'https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?limit=100'},
-  {sport:'soccer',league:'La Liga',url:'https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?limit=100'},
-  {sport:'soccer',league:'Serie A',url:'https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?limit=100'},
-  {sport:'soccer',league:'Champions League',url:'https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?limit=100'},
-  {sport:'american',league:'NFL',url:'https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?limit=100'}
+const ESPN_LIVE_FEEDS=[
+  ["tennis","ATP","https://site.api.espn.com/apis/site/v2/sports/tennis/atp/scoreboard?limit=100"],
+  ["tennis","WTA","https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard?limit=100"],
+  ["hockey","NHL","https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?limit=100"],
+  ["soccer","Premier League","https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?limit=100"],
+  ["soccer","La Liga","https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?limit=100"],
+  ["soccer","Serie A","https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?limit=100"],
+  ["soccer","Champions League","https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?limit=100"],
+  ["american","NFL","https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?limit=100"]
 ];
 function practiceMarkets(sport,home,away,seedText=''){
   // Deterministic match-specific virtual prices, not bookmaker quotes.
@@ -346,34 +31,6 @@ function practiceMarkets(sport,home,away,seedText=''){
   const favP=.53+(h%1900)/10000, margin=1.06;
   return [[home,Number((1/(favP*margin)).toFixed(2))],[away,Number((1/((1-favP)*margin)).toFixed(2))]];
 }
-function mapEspnEvent(event,feed){
-  const comp=(event.competitions||[])[0]||{};
-  const competitors=comp.competitors||[];
-  const home=competitors.find(x=>x.homeAway==='home')||competitors[0]||{};
-  const away=competitors.find(x=>x.homeAway==='away')||competitors[1]||{};
-  const homeName=home.team?.displayName||home.team?.name||home.displayName||'Home';
-  const awayName=away.team?.displayName||away.team?.name||away.displayName||'Away';
-  const st=comp.status||event.status||{};
-  const type=st.type||{};
-  const state=String(type.state||'pre').toLowerCase();
-  const live=state==='in';
-  const finished=state==='post';
-  const scoreParts=[home.score,away.score];
-  const score=scoreParts.some(v=>v!==undefined&&v!==null&&v!=='')?scoreParts.map(v=>v??'0').join('–'):'';
-  const when=event.date?new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Taipei',weekday:'short',day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(event.date))+' Taipei':'Time TBA';
-  const detail=type.shortDetail||type.detail||type.name||'';
-  const markets=practiceMarkets(feed.sport,homeName,awayName,event.id||'');
-  return {
-    id:'espn_'+feed.league.replace(/[^a-z0-9]/gi,'_')+'_'+event.id,
-    sport:feed.sport,league:feed.league,
-    status:live?'LIVE · ESPN':finished?'FINISHED · ESPN':'UPCOMING · ESPN',
-    time:live?(detail||'In progress'):when,
-    a:homeName,b:awayName,score,commenceTime:event.date||'',
-    markets,source:'ESPN public scoreboard',updatedAt:new Date().toISOString(),
-    priceType:'SIMULATED PRACTICE PRICES'
-  };
-}
-function scoreKey(s){return String(s||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]/g,'');}
 function livePracticeMarkets(sport,home,away,homeScore,awayScore,clock,eventId){
   // Virtual in-play prices respond to score margin and match progress; never bookmaker quotes.
   const hs=Number.parseFloat(homeScore)||0,as=Number.parseFloat(awayScore)||0;
@@ -389,264 +46,111 @@ function livePracticeMarkets(sport,home,away,homeScore,awayScore,clock,eventId){
     return [[home,Number((1/(remain*pHome*1.06)).toFixed(2))],['Draw',Number((1/(drawP*1.06)).toFixed(2))],[away,Number((1/(remain*(1-pHome)*1.06)).toFixed(2))]];}
   return [[home,Number((1/(pHome*1.06)).toFixed(2))],[away,Number((1/((1-pHome)*1.06)).toFixed(2))]];
 }
-const ESPN_LIVE_FEEDS=[
-  ["tennis","ATP","https://site.api.espn.com/apis/site/v2/sports/tennis/atp/scoreboard?limit=100"],
-  ["tennis","WTA","https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard?limit=100"],
-  ["hockey","NHL","https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/scoreboard?limit=100"],
-  ["soccer","Premier League","https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?limit=100"],
-  ["soccer","La Liga","https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?limit=100"],
-  ["soccer","Serie A","https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?limit=100"],
-  ["soccer","Champions League","https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?limit=100"],
-  ["american","NFL","https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?limit=100"]
-];
-async function fetchDirectESPNLive(){
-  const results=await Promise.allSettled(ESPN_LIVE_FEEDS.map(async ([sport,league,url])=>{
-    const response=await fetch(url+(url.includes('?')?'&':'?')+'_='+Date.now(),{cache:'no-store',mode:'cors'});
-    if(!response.ok)throw new Error(league+' HTTP '+response.status);
-    const payload=await response.json();
-    return (payload.events||[]).map(event=>{
-      const comp=(event.competitions||[{}])[0],competitors=comp.competitors||[];
-      const home=competitors.find(x=>x.homeAway==='home')||competitors[0]||{};
-      const away=competitors.find(x=>x.homeAway==='away')||competitors[1]||{};
-      if(!home.team||!away.team)return null;
-      const status=comp.status||event.status||{},type=status.type||{};
-      const state=String(type.state||'').toLowerCase();
-      const homeScore=home.score,awayScore=away.score;
-      const hasScore=homeScore!==undefined&&homeScore!==null&&awayScore!==undefined&&awayScore!==null;
-      const clock=String(type.shortDetail||type.detail||status.displayClock||'').trim();
-      if(!hasScore||!['in','post'].includes(state))return null;
-      if(state==='in'&&!clock)return null;
-      return {id:String(event.id||''),sport,league,state,
-        home:home.team.displayName||home.team.name||'Home',
-        away:away.team.displayName||away.team.name||'Away',
-        homeScore:String(homeScore),awayScore:String(awayScore),
-        clock:state==='post'?(clock||'Final'):clock,date:event.date||'',
-        watchUrl:(event.links||[]).find(link=>/watch|video|stream/i.test(String(link.text||link.shortText||''))&&link.href)?.href||''};
-    }).filter(Boolean);
-  }));
-  const rows=results.flatMap(x=>x.status==='fulfilled'?x.value:[]);
-  const successful=results.filter(x=>x.status==='fulfilled').length;
-  if(!successful)throw new Error('Direct ESPN requests were blocked or unavailable.');
-  return {rows,successful,checkedAt:new Date().toISOString(),errors:results.filter(x=>x.status==='rejected').map(x=>String(x.reason))};
+const $=id=>document.getElementById(id),html=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#39;');
+const money=x=>'H$'+Number(x).toLocaleString('en-US',{maximumFractionDigits:2}), round=x=>Math.round(x*100)/100,day=86400000;
+const now=()=>Date.now(),dateKey=t=>new Date(t+28800000).toISOString().slice(0,10).replaceAll('-',''),stamp=t=>new Date(t).toLocaleString('en-GB',{timeZone:'Asia/Taipei',day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}), norm=x=>String(x||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('&','and').replace(/[^a-z0-9]/g,'');
+let toastTimer;function toast(s){$('notice').textContent=s;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('notice').textContent='',5000)}
+const host='https://ricklynn1-cell.github.io/Obscure-tennis/';
+const get=async url=>{const c=new AbortController(),timer=setTimeout(()=>c.abort(),11000);try{const r=await fetch(url,{cache:'no-store',signal:c.signal});if(!r.ok)throw Error('HTTP '+r.status);return await r.json()}finally{clearTimeout(timer)}};
+let events=new Map(),quotes=[],quoteTime=0,loading=false,last=0,problems=[],slip=[],screenName='Sportsbook',sport='all',limit=45;
+function read(key,def){try{return JSON.parse(localStorage.getItem(key))??def}catch{return def}}
+function store(key,data){try{localStorage.setItem(key,JSON.stringify(data));return true}catch{return false}}
+const valid=(n)=>n!==null&&n!==undefined&&String(n).trim()!==''&&Number.isFinite(Number(n));
+function parseGame(s,league,t,c,ev,group){
+ const tennis=s==='tennis',players=c.competitors||[];
+ if(players.length!==2)return;
+ const h=players.find(x=>x.homeAway==='home')||players[0],v=players.find(x=>x!==h);
+ const name=x=>x.team?.displayName||x.athlete?.displayName||x.athlete?.fullName||x.displayName||x.name;
+ const a=name(h),b=name(v),date=Date.parse(c.date||c.startDate||ev.date),status=c.status||ev.status||{},type=status.type||{},clock=String(type.shortDetail||type.detail||type.description||status.displayClock||'');
+ if(!a||!b||a===b||/^(tbd|winner of|loser of|qualifier$)/i.test(a)||/^(tbd|winner of|loser of|qualifier$)/i.test(b)||!Number.isFinite(date)||!(c.id||ev.id))return;
+ let phase=type.completed||type.state==='post'?'final':type.state==='in'?'live':type.state==='pre'?'pre':'hold';
+ const detail=[clock,type.name,type.description,type.detail].join(' ');
+ if(/cancel|abandon|walkover|no contest/i.test(detail))phase='void';else if(/postpon|suspend|delayed|interrupted/i.test(detail))phase='hold';
+ const num=x=>x.score?.value??x.score?.displayValue??x.score,sets=x=>(x.linescores||[]).map(k=>k.displayValue??k.value??k).filter(valid).map(Number);
+ let ha=num(h),va=num(v),sh=sets(h),sv=sets(v),winner='';
+ if(tennis){if(h.winner===true&&v.winner!==true)winner=a;if(v.winner===true&&h.winner!==true)winner=b;
+ if(sh.length&&sh.length===sv.length){ha=sh.filter((n,i)=>n>sv[i]).length;va=sv.filter((n,i)=>n>sh[i]).length}}
+ else if(valid(ha)&&valid(va)){if(s==='soccer'&&/AET|penalt|extra time|after et/i.test(detail)){if(sh.length>=2&&sv.length>=2){ha=sh[0]+sh[1];va=sv[0]+sv[1]}else phase='hold'}
+ winner=Number(ha)===Number(va)?'Draw':Number(ha)>Number(va)?a:b}
+ if(phase==='final'&&!winner)phase='hold';if(phase==='live'&&(!valid(ha)||!valid(va)))phase='hold';
+ const id=tennis?'tennis_'+league.toLowerCase()+'_'+c.id:'live_'+league.replace(/[^a-z0-9]/gi,'_')+'_'+(ev.id||c.id);
+ return {id,sport:s,league,caption:tennis?[league,ev.shortName||ev.name,group?.grouping?.displayName].filter(Boolean).join(' · '):league,a,b,date,phase,clock,winner,ha,va,scoreA:tennis&&sh.length?sh.join('  '):ha,scoreB:tennis&&sv.length?sv.join('  '):va,seen:t};
 }
-function tennisCompetitions(payload){
-  const rows=[];
-  for(const tournament of (payload.events||[])){
-    const groups=tournament.groupings||[];
-    for(const group of groups){
-      for(const match of (group.competitions||[]))rows.push({tournament,group,match});
-    }
-    for(const match of (tournament.competitions||[]))rows.push({tournament,group:null,match});
-  }
-  return rows;
-}
-function tennisMatchEvent(row,league){
-  const {tournament,group,match}=row;
-  const competitors=match.competitors||[];
-  if(competitors.length<2)return null;
-  const playerName=x=>x.athlete?.displayName||x.athlete?.fullName||x.athlete?.shortName||x.team?.displayName||x.displayName||x.name||'Player';
-  const a=playerName(competitors[0]),b=playerName(competitors[1]);
-  const status=match.status||{},type=status.type||{};
-  const state=String(type.state||'pre').toLowerCase();
-  const completed=Boolean(type.completed)||state==='post';
-  const live=state==='in'||/in progress|live/i.test(String(type.description||''));
-  const date=match.date||match.startDate||match.competitions?.[0]?.date||'';
-  const time=date?new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Taipei',weekday:'short',day:'2-digit',month:'short',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).format(new Date(date))+' Taipei':'Time TBA';
-  const scoreOf=x=>(x.linescores||[]).map(s=>s.displayValue??s.value??'').filter(v=>v!=='').join(' ');
-  const sa=scoreOf(competitors[0]),sb=scoreOf(competitors[1]);
-  const score=sa||sb?sa+' – '+sb:'';
-  const detail=type.shortDetail||type.detail||type.description||status.displayClock||'';
-  const round=match.round?.displayName||match.notes?.[0]?.text||group?.grouping?.displayName||'Singles';
-  const tournamentName=tournament.name||tournament.shortName||league;
-  const id='tennis_'+league.toLowerCase()+'_'+String(match.id||((a+'_'+b+'_'+date))).replace(/[^a-z0-9_-]/gi,'_');
-  const markets=live?livePracticeMarkets('tennis',a,b,competitors[0].score||0,competitors[1].score||0,detail,id):practiceMarkets('tennis',a,b,id);
-  return {id,sport:'tennis',league:league+' · '+tournamentName+' · '+round,
-    status:completed?'FINISHED · ESPN':live?'LIVE · SCORE VERIFIED':'UPCOMING · ESPN',
-    time:live?(detail||'In progress'):completed?(detail||'Final'):time,
-    periodClock:live?(detail||'In progress'):'',
-    a,b,score,markets:completed?[]:markets,source:'ESPN tennis scoreboard',
-    scoreUpdatedAt:live?new Date().toISOString():'',
-    commenceTime:date,priceType:live?'SIMULATED IN-PLAY PRICES':'SIMULATED PRACTICE PRICES'};
-}
-async function refreshUpcomingTennis(){
-  const now=new Date(),end=new Date(now.getTime()+7*24*60*60*1000);
-  const ymd=d=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Taipei',year:'numeric',month:'2-digit',day:'2-digit'}).format(d).replace(/-/g,'');
-  const dateRange=ymd(now)+'-'+ymd(end);
-  const feeds=[{league:'ATP',url:'https://site.api.espn.com/apis/site/v2/sports/tennis/atp/scoreboard'},{league:'WTA',url:'https://site.api.espn.com/apis/site/v2/sports/tennis/wta/scoreboard'}];
-  const results=await Promise.allSettled(feeds.map(async feed=>{
-    const response=await fetch(feed.url+'?dates='+dateRange+'&limit=500&_='+Date.now(),{cache:'no-store',mode:'cors'});
-    if(!response.ok)throw new Error(feed.league+' HTTP '+response.status);
-    const payload=await response.json();
-    return tennisCompetitions(payload).map(row=>tennisMatchEvent(row,feed.league)).filter(Boolean);
-  }));
-  const events=results.flatMap(x=>x.status==='fulfilled'?x.value:[]);
-  const failed=results.filter(x=>x.status==='rejected').map(x=>String(x.reason));
-  const future=events.filter(e=>{const t=new Date(e.commenceTime||'').getTime();return e.status==='LIVE · SCORE VERIFIED'||e.status==='FINISHED · ESPN'||!Number.isFinite(t)||t>=Date.now()-30*60*1000;});
-  const ids=new Set(future.map(e=>e.id));
-  state.events=(state.events||[]).filter(e=>!String(e.id).startsWith('tennis_atp_')&&!String(e.id).startsWith('tennis_wta_')||ids.has(e.id));
-  for(const e of future){const old=state.events.find(x=>x.id===e.id);if(old)Object.assign(old,e);else state.events.push(e);}
-  return {count:future.filter(e=>e.status!=='FINISHED · ESPN').length,live:future.filter(e=>e.status==='LIVE · SCORE VERIFIED').length,failed,dateRange};
-}
-async function refreshLiveScores(){
-  let rows=[],updatedAt='',source='ESPN direct scoreboard',errors=[];
-  try{
-    const direct=await fetchDirectESPNLive();
-    rows=direct.rows;updatedAt=direct.checkedAt;errors=direct.errors;
-  }catch(directError){
-    const r=await fetch('live-scores.json?refresh='+Date.now(),{cache:'no-store'});
-    if(!r.ok)throw new Error('Direct ESPN refresh failed and server snapshot is unavailable.');
-    const payload=await r.json();
-    rows=(payload.events||[]).filter(row=>row.hasScore&&(row.state==='in'||row.state==='post'));
-    updatedAt=payload.updatedAt;source='ESPN cached snapshot';errors=[String(directError)];
-  }
-  const norm=s=>String(s||'').normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]/g,'');
-  const scoreRows=rows.map(row=>({...row,homeKey:norm(row.home),awayKey:norm(row.away)}));
-  state.events=(state.events||[]).filter(e=>!String(e.id).startsWith('live_')&&!scoreRows.some(row=>
-    e.sport===row.sport&&((norm(e.a)===row.homeKey&&norm(e.b)===row.awayKey)||(norm(e.a)===row.awayKey&&norm(e.b)===row.homeKey))
-  ));
-  let updated=0;
-  for(const row of scoreRows){
-    const finished=row.state==='post';
-    state.events.push({
-      id:'live_'+row.league.replace(/[^a-z0-9]/gi,'_')+'_'+row.id,
-      sport:row.sport,league:row.league,
-      status:finished?'FINISHED · ESPN':'LIVE · SCORE VERIFIED',
-      time:row.clock,periodClock:finished?'':row.clock,
-      a:row.home,b:row.away,
-      score:String(row.homeScore)+'–'+String(row.awayScore),
-      markets:finished?[]:livePracticeMarkets(row.sport,row.home,row.away,row.homeScore,row.awayScore,row.clock,row.id),
-      source:source,
-      priceType:finished?'FINAL SCORE · ESPN':'SIMULATED IN-PLAY PRICES',
-      scoreUpdatedAt:updatedAt,
-      commenceTime:row.date||'',
-      watchUrl:row.watchUrl||''
-    });
-    updated++;
-  }
-  resolveVerifiedBetResults();
-  return {updated,total:rows.length,updatedAt,errors,source};
-}
-async function refreshFreeFeed(){
-  if(feedBusy)return;
-  feedBusy=true;feedState='Loading cached public fixtures…';feedErrors=[];updateFeedBanner();
-  try{
-    const response=await fetch('scores.json?refresh='+Date.now(),{cache:'no-store'});
-    if(!response.ok)throw new Error('Fixture service is preparing its first update (HTTP '+response.status+').');
-    const payload=await response.json();
-    const fresh=Array.isArray(payload.events)?payload.events:[];
-     // Next Gen ATP Finals 2026 semifinal practice markets (virtual prices, not bookmaker quotes).
-     const nextGen=[
-       {id:'nextgen_2026_landaluce_sakamoto',sport:'tennis',league:'ATP · NEXT GEN FINALS · SEMIFINAL',status:'UPCOMING · NEXT GEN',time:'Sun 13 Dec · 02:00 Taipei (19:00 CET)',a:'Martin Landaluce',b:'Rei Sakamoto',markets:[['Martin Landaluce',1.61],['Rei Sakamoto',2.38]],type:'two',priceType:'SIMULATED PRACTICE PRICES'},
-       {id:'nextgen_2026_kumstat_blanch',sport:'tennis',league:'ATP · NEXT GEN FINALS · SEMIFINAL',status:'UPCOMING · NEXT GEN',time:'Sun 13 Dec · 03:30 Taipei (20:30 CET)',a:'Jan Kumstat',b:'Darwin Blanch',markets:[['Jan Kumstat',1.48],['Darwin Blanch',3.00]],type:'two',priceType:'SIMULATED PRACTICE PRICES'}
-     ];
-     for(const match of nextGen)if(!fresh.some(e=>e.id===match.id))fresh.push(match);
-    state.events=(state.events||[]).filter(e=>String(e.id).startsWith('m')).concat(fresh);
-    let liveResult;try{liveResult=await refreshLiveScores();}catch(scoreErr){throw new Error('Bookmaker fixtures loaded, but live scores failed: '+scoreErr.message);}let tennisSchedule={count:0,failed:[]};try{tennisSchedule=await refreshUpcomingTennis();}catch(scheduleErr){tennisSchedule.failed=[String(scheduleErr)];}
-    localStorage.setItem('houseState',JSON.stringify(state));
-    lastFeedAt=payload.updatedAt||new Date().toISOString();
-    feedErrors=payload.errors||[];
-    feedState='Loaded '+fresh.length+' bookmaker fixtures, '+tennisSchedule.count+' ATP/WTA matches ('+tennisSchedule.live+' live) and '+liveResult.updated+' other live games. Score snapshot: '+new Date(liveResult.updatedAt).toLocaleTimeString('en-GB',{timeZone:'Asia/Taipei'})+' Taipei.';feedErrors=[...(liveResult.errors||[]),...(tennisSchedule.failed||[])];
-  }catch(err){
-    feedState='Fixture service not ready: '+(err&&err.message?err.message:String(err));
-  }
-  feedBusy=false;updateFeedBanner();render();
-}
-document.addEventListener('click',e=>{if(e.target&&['refreshFeed','refreshFeedTop'].includes(e.target.id))refreshFreeFeed()});
-// ITF-only feed: free tier provides live/upcoming scores and fixtures, not bookmaker odds.
-let itfRows=[], itfFilter='upcoming', itfTier='all', itfStatus='No API key saved yet.';
-function itfStatusText(){return esc(itfStatus)}
-function itfScore(m){
-  const sc=m.score||{};
-  if(!sc)return 'Score not available';
-  const sets=Array.isArray(sc.sets)?sc.sets.join('–'):'';
-  const games=Array.isArray(sc.games)?sc.games[0].map((g,i)=>`${g}-${(sc.games[1]||[])[i]??'?'}`).join(' · '):'';
-  const points=Array.isArray(sc.points)?sc.points.join('–'):'';
-  return [sets,games,points].filter(Boolean).join('  ')||'Score not available';
-}
-function itfMarkup(){
-  const rows=itfRows.filter(m=>(itfFilter==='all'||m.status===itfFilter)&&(itfTier==='all'||m.tier===itfTier));
-  if(!rows.length)return '<div class="empty">No ITF matches loaded for this filter. Save your free API key and load the feed.</div>';
-  return rows.map(m=>{
-    const p1=m.players?.p1?.name||'Player 1',p2=m.players?.p2?.name||'Player 2';
-    const live=m.status==='live',date=m.scheduled_time?new Date(m.scheduled_time).toLocaleString():'Start time unavailable';
-    const tier=(m.tier||'ITF').replaceAll('_',' ').toUpperCase();
-    const score=itfScore(m);
-    const eventId='itf_'+m.id;
-    const linked=state.events.find(e=>e.id===eventId);
-    const markets=linked?.markets||[];
-    const oddsUI=markets.length?`<div class="market">${markets.map((o,i)=>`<button class="odd" data-pick="${eventId}|${i}"><small>${esc(o[0])}</small><strong>${Number(o[1]).toFixed(2)}</strong></button>`).join('')}</div>`:
-      `<div class="muted" style="margin:8px 0">No free bookmaker odds for this ITF match. Set virtual prices:</div>
-      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px"><label class="muted">${esc(p1)}<input class="stake" type="number" min="1.01" step=".01" id="itfA_${m.id}" value="${practiceMarkets("tennis",p1,p2,String(m.id))[0][1].toFixed(2)}"></label><label class="muted">${esc(p2)}<input class="stake" type="number" min="1.01" step=".01" id="itfB_${m.id}" value="${practiceMarkets("tennis",p1,p2,String(m.id))[1][1].toFixed(2)}"></label></div>
-      <button class="smallbtn" data-house="${m.id}" style="margin-top:5px">ADD VIRTUAL PRICES</button>`;
-    return `<div class="card match"><div class="matchtop"><div><div class="league">${esc(m.tournament||'ITF World Tennis Tour')} · ${tier} · ${esc(m.round_label||m.round||'')}</div><div class="teams">${esc(p1)} <span style="color:#65717e;font-weight:400">vs</span> ${esc(p2)}</div><div class="muted">${esc(m.gender||'')} · ${esc(m.draw||'draw unknown')} ${m.is_qualifying===true?'· QUALIFYING':''} ${m.surface?'· '+esc(m.surface):''}</div></div><div style="text-align:right"><div class="${live?'live':'muted'}">${live?'LIVE':'UPCOMING'}</div><div class="muted">${esc(date)}</div></div></div><div class="muted" style="margin:0 0 10px">Score: ${esc(score)}</div>${oddsUI}</div>`;
-  }).join('');
-}
-async function loadITF(){
-  const key=localStorage.getItem('obtp_itf_key');
-  if(!key){itfStatus='No API key saved. Paste your free key and tap SAVE KEY.';renderItfPage();return}
-  const statusEl=document.getElementById('itfStatus');
-  if(statusEl)statusEl.textContent='Checking the Live Tennis API connection…';
-  const base='https://api.livetennisapi.com/api/public/v1/matches';
-  async function requestMatches(status){
-    const url=base+'?'+new URLSearchParams({status,tour:'itf',draw:'singles',limit:'100'}).toString();
-    let response;
-    try{response=await fetch(url,{method:'GET',headers:{'X-API-Key':key,'Accept':'application/json'},cache:'no-store',mode:'cors'});}
-    catch(err){throw new Error('Browser could not reach the API ('+(err&&err.message?err.message:'network/CORS failure')+'). Check your connection and try again.');}
-    const raw=await response.text();
-    let body={};
-    try{body=raw?JSON.parse(raw):{};}catch(_){body={raw:raw.slice(0,240)};}
-    if(!response.ok){
-      const detail=body.message||body.error||body.detail||body.raw||response.statusText||'No explanation returned';
-      const meaning=response.status===401?'API key not recognised or not active.':response.status===403?'This key does not have access to this endpoint.':response.status===429?'Free API request limit reached.':response.status===400?'The API rejected a query parameter.':'';
-      throw new Error(status.toUpperCase()+' request HTTP '+response.status+'. '+meaning+' Provider says: '+String(detail).slice(0,220));
-    }
-    if(!Array.isArray(body.data))throw new Error(status.toUpperCase()+' request succeeded, but the provider response did not contain the expected data list.');
-    return body.data;
-  }
-  try{
-    const live=await requestMatches('live');
-    const upcoming=await requestMatches('upcoming');
-    const combined=[...live,...upcoming];
-    itfRows=combined;
-    for(const m of combined){
-      const id='itf_'+m.id;
-      let ev=state.events.find(x=>x.id===id);
-      const p1=m.players?.p1?.name||'Player 1',p2=m.players?.p2?.name||'Player 2';
-      if(!ev){state.events.push({id,sport:'tennis',league:(m.tournament||'ITF')+' · '+(m.tier||'ITF'),status:m.status==='live'?'LIVE · ITF FEED':'UPCOMING · ITF FEED',time:m.scheduled_time||'',a:p1,b:p2,score:itfScore(m),markets:[]});}
-      else{ev.status=m.status==='live'?'LIVE · ITF FEED':'UPCOMING · ITF FEED';ev.score=itfScore(m);ev.time=m.scheduled_time||ev.time;}
-    }
-    localStorage.setItem('houseState',JSON.stringify(state));
-    itfStatus=`Connection successful. ${live.length} live and ${upcoming.length} upcoming ITF singles matches returned.`;
-    renderItfPage();
-  }catch(err){itfStatus='Connection problem: '+(err&&err.message?err.message:String(err));renderItfPage();}
-}
-function renderItfPage(){
- const st=document.getElementById('itfStatus');if(st)st.textContent=itfStatus;
- const list=document.getElementById('itfMatches');if(list)list.innerHTML=itfMarkup();
- const keyInput=document.getElementById('itfKey');if(keyInput&&!keyInput.value&&localStorage.getItem('obtp_itf_key'))keyInput.value='••••••••••••••••';
-}
-document.addEventListener('click',async e=>{
- if(e.target?.id==='saveItfKey'){const v=document.getElementById('itfKey').value.trim();if(!v||v.startsWith('••')){itfStatus='Paste a valid API key first.'}else{localStorage.setItem('obtp_itf_key',v);itfStatus='Free API key saved on this device.'}renderItfPage()}
- if(e.target?.id==='clearItfKey'){localStorage.removeItem('obtp_itf_key');document.getElementById('itfKey').value='';itfRows=[];itfStatus='API key cleared.';renderItfPage()}
- if(e.target?.id==='loadItf')await loadITF();
- const f=e.target?.closest('[data-itf-status]');if(f){itfFilter=f.dataset.itfStatus;document.querySelectorAll('[data-itf-status]').forEach(b=>b.classList.toggle('active',b===f));renderItfPage()}
- const tf=e.target?.closest('[data-itf-tier]');if(tf){itfTier=tf.dataset.itfTier;document.querySelectorAll('[data-itf-tier]').forEach(b=>b.classList.toggle('active',b===tf));renderItfPage()}
- const house=e.target?.closest('[data-house]');if(house){
-   const m=itfRows.find(x=>String(x.id)===house.dataset.house);if(!m)return;
-   const a=Number(document.getElementById('itfA_'+m.id).value),b=Number(document.getElementById('itfB_'+m.id).value);
-   if(!(a>1&&b>1)){alert('Enter decimal prices greater than 1.00');return}
-   const p1=m.players?.p1?.name||'Player 1',p2=m.players?.p2?.name||'Player 2',id='itf_'+m.id;
-   let ev=state.events.find(x=>x.id===id);if(!ev){ev={id,sport:'tennis',league:m.tournament||'ITF',status:'LIVE · ITF FEED',time:m.scheduled_time||'',a:p1,b:p2,markets:[]};state.events.push(ev)}
-   ev.markets=[[p1,a],[p2,b]];save();renderItfPage();
- }
-});
+function ingest(g){if(!g)return;const old=events.get(g.id);if(old&&(['final','void'].includes(old.phase)&&!['final','void'].includes(g.phase)||old.seen>g.seen||old.phase==='live'&&g.phase==='pre'&&old.date===g.date))return;events.set(g.id,g)}
+async function loadLeague([s,l,url],range){const q=await get(url.split('?')[0]+'?limit=500'+(range?'&dates='+range:'')+'&_='+now());if(!Array.isArray(q.events))throw Error(l);
+ for(const e of q.events){for(const group of [e,...(e.groupings||[])])for(const c of group.competitions||[])ingest(parseGame(s,l,now(),c,e,group))}}
+function same(g,p){return g.sport===p.sport&&((norm(g.a)===norm(p.a)&&norm(g.b)===norm(p.b))||(norm(g.a)===norm(p.b)&&norm(g.b)===norm(p.a)))&&Math.abs(g.date-Date.parse(p.commenceTime||p.commence_time))<10800000}
+function match(p){const exact=events.get(p.eventId);if(exact)return exact;const found=[...events.values()].filter(g=>same(g,p));return found.length===1?found[0]:null}
+function phase(g){if(g.phase==='live'&&(now()-g.seen>95000||g.seen>now()+30000))return 'hold';if(g.phase==='pre'&&g.date<=now())return 'hold';return g.phase}
+function prices(g){let kind=phase(g);if(kind==='live')return ['Live · simulated',livePracticeMarkets(g.sport,g.a,g.b,g.ha,g.va,g.clock,g.id)];if(kind!=='pre'||now()-g.seen>15*60000)return ['',[]];
+ const q=quotes.find(x=>same(g,x));if(q&&now()-quoteTime<12*3600000&&quoteTime<=now()+30000&&Array.isArray(q.markets)&&q.markets.length===(g.sport==='soccer'?3:2)&&q.markets.every(m=>[g.a,g.b,'Draw'].some(n=>norm(n)===norm(m[0]))&&valid(m[1])&&Number(m[1])>1))return ['Bookmaker · '+stamp(quoteTime),q.markets.map(m=>[norm(m[0])===norm(g.a)?g.a:norm(m[0])===norm(g.b)?g.b:'Draw',Number(m[1])])];
+ return ['House · simulated',practiceMarkets(g.sport,g.a,g.b,g.id)]}
+function displayRows(){return [...events.values()].filter(g=>g.date>now()-day*4&&g.date<now()+day*8)}
+async function refresh(full=false){if(loading)return;loading=true;$('refresh').disabled=true;
+ try{const t=now(),long=full||!last||t-last>600000;problems=[];
+ const tasks=ESPN_LIVE_FEEDS.map(async f=>{try{await loadLeague(f,'')}catch{problems.push(f[1])}});
+ if(long){last=t;const range=dateKey(t-2*day)+'-'+dateKey(t+7*day);for(const f of ESPN_LIVE_FEEDS)tasks.push(loadLeague(f,range).catch(()=>problems.push(f[1]+' schedule')));
+ tasks.push(get(host+'scores.json?refresh='+t).then(p=>{quotes=p.events||[];quoteTime=Date.parse(p.updatedAt)||0;for(const q of quotes){if(!q.a||!q.b||!q.id||!Array.isArray(q.markets)||!q.markets.length||now()-quoteTime>12*3600000)continue;const date=Date.parse(q.commenceTime||q.commence_time);if(!(date>now()))continue;ingest({id:'fixture_'+q.id,league:q.league,caption:q.league,sport:q.sport,a:q.a,b:q.b,phase:'pre',date,seen:t})}}).catch(()=>{quoteTime=0}));
+ const missing=new Set();for(const bet of wallet.bets.filter(b=>b.status==='Open'))for(const p of bet.picks||[]){const dt=Date.parse(p.commenceTime);if(dt<t-2*day&&dt>t-60*day&&!['final','void'].includes(match(p)?.phase)){const f=ESPN_LIVE_FEEDS.find(f=>f[1]===p.league);if(f)missing.add(JSON.stringify([f,dateKey(dt-day)+'-'+dateKey(dt+day)]))}}
+ for(const spec of [...missing].slice(0,8))tasks.push(loadLeague(...JSON.parse(spec)).catch(()=>problems.push('Past results')))}
+ await Promise.all(tasks);
+ if(problems.length){try{const backup=await get(host+'live-scores.json?refresh='+t),seen=Date.parse(backup.updatedAt);if(seen<=now()+30000&&seen>now()-day)for(const r of backup.events||[]){if(!problems.includes(r.league)||r.sport==='tennis'||!r.hasScore||!['in','post'].includes(r.state)||r.sport==='soccer'&&/penalt|AET/i.test(r.clock))continue;
+ ingest(parseGame(r.sport,r.league,seen,{id:r.id,date:r.date,status:{type:{state:r.state,shortDetail:r.clock}},competitors:[{team:{displayName:r.home},score:r.homeScore},{team:{displayName:r.away},score:r.awayScore}]},{id:r.id}))}}catch{}}
+ for(const [id,g] of events)if(g.date<now()-5*day&&!wallet.bets.some(b=>b.status==='Open'&&b.picks?.some(p=>p.eventId===id)))events.delete(id);
+ for(const [key,g] of events)if(key.startsWith('fixture_')&&[...events.values()].some(o=>!o.id.startsWith('fixture_')&&same(o,{...g,commenceTime:new Date(g.date).toISOString()})))events.delete(key);store('board-2',displayRows());checked=now();draw();await settle();}finally{loading=false;$('refresh').disabled=false}}
 
-render();
-updateFeedBanner();
-obscureInit();
-// Load the same-origin fixture file; this avoids browser cross-origin feed failures.
-setTimeout(()=>refreshFreeFeed(),900);
-// Keep the board fresh automatically while the page remains open.
-setInterval(()=>{if(!document.hidden)refreshFreeFeed()},30000);
-</script>
-</body></html>
+const empty=()=>({balance:100000,initial:100000,bets:[],events:[],slip:[]});
+let wallet=read('guest-2',empty()),checked=0,db,user=null,version=null,busy=false,ready=false,polling=false,cloudError='',epoch=0;
+function applyRemote(d){if(!d?.state||!Array.isArray(d.state.bets)||!Number.isFinite(d.state.balance)||!d.updated_at)throw Error('Wallet data unavailable. No changes saved.');version=d.updated_at;wallet=d.state;cloudError=''}
+async function pull(){if(!user||busy||polling)return;polling=true;const token=epoch;try{const {data,error}=await db.from('house_state').select('state,updated_at').eq('user_id',user.id).maybeSingle();if(token!==epoch||busy)return;if(error)throw error;
+ if(!data){if(version)throw Error('Could not find existing wallet');const created=await db.from('house_state').insert({user_id:user.id,state:empty(),updated_at:new Date().toISOString()}).select('state,updated_at').single();if(token!==epoch)return;if(created.error)throw created.error;applyRemote(created.data)}else if(data.updated_at!==version)applyRemote(data);else if(ready&&!cloudError)return;
+ ready=true;cloudError='';draw();}catch(e){if(token===epoch){cloudError=e.message;ready=false;draw()}}finally{polling=false}}
+async function enter(session){epoch++;user=session?.user||null;version=null;slip=[];ready=!user;cloudError='';wallet=user?empty():read('guest-2',empty());draw();if(user){await pull();last=0;refresh(true)}}
+async function connect(){try{if(!window.supabase)throw Error('Wallet library unavailable');db=window.supabase.createClient(OBSCURE_SUPABASE_URL,OBSCURE_SUPABASE_KEY);const {data,error}=await db.auth.getSession();if(error)throw error;await enter(data.session);db.auth.onAuthStateChange((event,s)=>{if(event==='SIGNED_OUT'&&user)setTimeout(()=>enter(null),0);if(event==='SIGNED_IN'&&s?.user?.id!==user?.id)setTimeout(()=>enter(s),0)})}catch(e){cloudError=e.message;ready=!user;draw()}}
+async function commit(change){if(busy||!ready)return false;busy=true;epoch++;const next=structuredClone(wallet);try{if(!change(next))return false;
+ if(user){const at=new Date(Math.max(now(),Date.parse(version)+1)).toISOString();const {data,error}=await db.from('house_state').update({state:next,updated_at:at}).eq('user_id',user.id).eq('updated_at',version).select('state,updated_at').maybeSingle();if(error)throw error;if(!data)throw Error('Wallet changed on another device. Refreshing before any further bets.');applyRemote(data)}else{if(!store('guest-2',next))throw Error('Device storage unavailable');wallet=next}return true
+ }catch(e){toast(e.message);if(user){ready=false;cloudError=e.message;setTimeout(pull,300)}return false}finally{busy=false;draw()}}
+function outcome(p){const g=match(p);if(!g)return null;if(g.phase==='void')return 'void';if(g.phase!=='final'||!g.winner)return null;
+ if(g.winner==='Draw'&&g.sport!=='soccer')return 'void';if(![g.a,g.b,'Draw'].map(norm).includes(norm(p.selection)))return null;return norm(p.selection)===norm(g.winner)?'won':'lost'}
+async function settle(){if(!ready||busy)return;
+ const candidates=wallet.bets.filter(b=>b.status==='Open'&&b.picks?.length&&b.picks.every(p=>outcome(p)!==null));if(!candidates.length)return;
+ const ids=new Set(candidates.map(b=>b.id));await commit(w=>{let changed=false;for(const b of w.bets){if(b.status!=='Open'||!ids.has(b.id))continue;
+ const results=b.picks.map(outcome);if(results.includes(null)||!valid(b.stake)||!b.picks.every(p=>valid(p.odds)&&p.odds>1))continue;
+ const lost=results.includes('lost'),voided=results.every(r=>r==='void');const paid=lost?0:round(b.picks.reduce((n,p,i)=>results[i]==='void'?n:n*p.odds,Number(b.stake)));
+ b.status=lost?'Lost':voided?'Void':'Won';b.paid=paid;b.pnl=round(paid-b.stake);b.settlementState='settled';b.settledAt=new Date().toISOString();b.settlementNote='Verified ESPN result';b.picks.forEach((p,i)=>{p.result=results[i];p.resultText=scoreText(match(p))});w.balance=round(w.balance+paid);changed=true}return changed})}
+function scoreText(g){if(!g)return '';const s=phase(g);if(s==='pre')return stamp(g.date);if(s==='void')return 'Void';if(s==='hold')return 'Awaiting confirmation';return (s==='final'?'Final':g.clock)+' · '+(g.scoreA??'')+' – '+(g.scoreB??'')+(s==='final'&&g.winner?' · '+g.winner:'')}
+function select(id,i){if(busy)return;const g=events.get(id);if(!g)return;const [kind,markets]=prices(g),m=markets[i];if(!m)return;const active=slip.some(p=>p.eventId===id&&p.selection===m[0]);slip=slip.filter(p=>p.eventId!==id);if(!active)slip.push({eventId:id,key:id+'|'+i,selection:m[0],odds:m[1],a:g.a,b:g.b,league:g.league,sport:g.sport,commenceTime:new Date(g.date).toISOString(),kind});draw()}
+function current(p){const g=events.get(p.eventId);if(!g)return null;const [kind,m]=prices(g),pick=m.find(x=>x[0]===p.selection);return pick?{...p,odds:pick[1],kind,placedScore:scoreText(g),placedStatus:phase(g)}:null}
+const total=()=>slip.reduce((v,p)=>v*p.odds,1);
+async function place(){const stake=Number($('stake').value);if(busy||!ready||!slip.length||!Number.isInteger(stake)||stake<1||stake>wallet.balance||!Number.isFinite(stake*total()))return;
+ const picks=slip.map(current);if(picks.some(p=>!p)){slip=slip.filter(current);toast('A market closed. Please check your selections.');draw();return}
+ if(picks.some((p,i)=>p.odds!==slip[i].odds||p.kind!==slip[i].kind)){slip=picks;toast('Prices changed. Review the new ticket and tap again.');draw();return}
+ const odds=total(),ticket={id:'B'+crypto.randomUUID(),created:new Date().toISOString(),picks,stake,odds,return:round(odds*stake),status:'Open'};
+ $('place').disabled=true;if(await commit(w=>{if(w.balance<stake)return false;w.balance=round(w.balance-stake);w.bets.push(ticket);return true})){slip=[];$('slip').classList.remove('open');toast(user?'Ticket saved to shared wallet':'Practice ticket saved on this device');draw()}}
+$('wallet').onclick=()=>{$('acct').textContent=user?user.email+' · '+(ready?'Shared across devices':'Waiting for connection'):'Use your original sportsbook email and password on each device. Guest bets stay on this device and do not transfer.';$('auth').hidden=!!user;$('logout').hidden=!user;$('authmsg').textContent=cloudError||'Only use this version on your devices to avoid older versions overwriting your wallet.';$('login').showModal()};
+$('close').onclick=()=>$('login').close();$('logout').onclick=async()=>{if(busy)return;const r=await db.auth.signOut({scope:'local'});if(!r.error){$('login').close();await enter(null)}else $('authmsg').textContent=r.error.message};
+async function authenticate(join){if(!db){$('authmsg').textContent='Wallet service unavailable. Refresh and try again.';return}if(!$('auth').reportValidity()||busy)return;
+ $('authmsg').textContent='Connecting…';try{const creds={email:$('email').value.trim(),password:$('pass').value};const {data,error}=join?await db.auth.signUp(creds):await db.auth.signInWithPassword(creds);$('pass').value='';if(error)throw error;if(!data.session){$('authmsg').textContent='Check your email to confirm, then sign in here.';return}$('login').close();if(!user)await enter(data.session)}catch(e){$('authmsg').textContent=e.message}}
+$('auth').onsubmit=e=>{e.preventDefault();authenticate(false)};$('join').onclick=()=>authenticate(true);
+
+const views=['Sportsbook','Live','Results','Open bets','History'],sports={all:'All sports',tennis:'Tennis',hockey:'NHL',soccer:'Soccer',american:'NFL'};
+function card(g){const s=phase(g),[kind,odds]=prices(g),scored=s==='live'||s==='final';const line=(n,v)=>'<div class="line"><span>'+html(n)+'</span><span class="score">'+(scored?html(v):'')+'</span></div>';
+ return '<article><div class="row"><small class="k">'+html(g.caption)+'</small><span class="k '+(s==='live'?'live':'mut')+'">'+html(s==='live'?'● Live '+g.clock:s==='pre'?stamp(g.date):s==='hold'?'Awaiting score':s)+'</span></div><hr>'+line(g.a,g.scoreA)+line(g.b,g.scoreB)+(odds.length?'<div class="prices">'+odds.map(([n,v],i)=>'<button data-id="'+html(g.id)+'" data-i="'+i+'" class="'+(slip.some(p=>p.eventId===g.id&&p.selection===n)?'on':'')+'"><span>'+html(n)+'</span><strong>'+v.toFixed(2)+'</strong></button>').join('')+'</div><small>'+html(kind)+'</small>':'<small>'+stamp(g.date)+(s==='final'?' · '+html(g.winner):'')+'</small>')+'</article>'}
+function ticket(b){return '<article><div class="row"><b class="'+(b.status==='Won'?'good':'')+'">'+html(b.status)+'</b><small>'+html(b.created?stamp(Date.parse(b.created)):'')+'</small></div>'+(b.picks||[]).map(p=>'<div class="ticket"><small>'+html(p.a)+' vs '+html(p.b)+'</small><div class="line">'+html(p.selection)+' <span>'+Number(p.odds).toFixed(2)+'</span></div><small>'+html(p.resultText||scoreText(match(p))||'Waiting for verified match')+'</small></div>').join('')+'<p></p><div class="row"><span>Stake '+money(b.stake)+'</span><b>'+(b.status==='Open'?'Potential '+money(b.return):'Net '+money(b.pnl||0))+'</b></div></article>'}
+function drawSlip(){const stake=Number($('stake').value),price=total();$('picks').innerHTML=(slip.length?slip.map((p,i)=>'<div class="ticket"><small>'+html(p.a)+' vs '+html(p.b)+'</small><div class="line"><span>'+html(p.selection)+' · '+p.odds.toFixed(2)+'</span><button data-remove="'+i+'">×</button></div><small>'+html(p.kind)+'</small></div>').join(''):'<small>Tap a price to start a ticket.</small>')+'<p></p>';
+ $('quote').innerHTML='<div class="row"><small>'+slip.length+' picks · '+price.toFixed(2)+'</small><b>'+money(stake>0&&slip.length?stake*price:0)+'</b></div><p><small>Potential return including stake</small></p>';
+ $('place').disabled=!ready||busy||!slip.length||!Number.isInteger(stake)||stake<1||stake>wallet.balance;$('quick').hidden=!slip.length;$('quick').textContent='Bet slip · '+slip.length+' picks · '+price.toFixed(2);if(!slip.length)$('slip').classList.remove('open')}
+function draw(){const all=displayRows(),live=all.filter(g=>phase(g)==='live'),open=wallet.bets.filter(b=>b.status==='Open'),isBet=views.indexOf(screenName)>=3;
+ $('wallet').textContent=(user?'Shared ':'Guest ')+(ready?money(wallet.balance):'…');$('sync').textContent=cloudError?'Sync paused · tap wallet':user?ready?'Synced · play money':'Connecting…':'Device only · tap to sign in';
+ $('views').innerHTML=views.map((v,i)=>'<button class="'+(screenName===v?'on':'')+'" data-view="'+i+'">'+v+(i===1?' '+live.length:i===3?' '+open.length:'')+'</button>').join('');
+ $('filters').innerHTML=Object.entries(sports).map(([k,v])=>'<button class="'+(sport===k?'on':'')+'" data-sport="'+k+'">'+v+'</button>').join('');$('heading').textContent=screenName;
+ $('msg').textContent=isBet?('Open stakes '+money(open.reduce((n,b)=>n+Number(b.stake),0))+' · Settled P/L '+money(wallet.bets.reduce((n,b)=>n+Number(b.pnl||0),0))):(checked?'Checked '+stamp(checked)+' Taipei · '+live.length+' live · '+all.filter(g=>phase(g)==='pre').length+' upcoming'+(problems.length?' · Delayed: '+problems.join(', '):''):'Checking league feeds…');
+ const q=$('find').value.toLowerCase().trim(),fits=g=>(sport==='all'||g.sport===sport)&&[g.a,g.b,g.caption,g.league].join(' ').toLowerCase().includes(q);
+ const list=isBet?wallet.bets.filter(b=>(screenName==='Open bets')===(b.status==='Open')&&b.picks?.some(fits)).reverse():all.filter(g=>fits(g)&&(screenName==='Live'?phase(g)==='live':screenName==='Results'?['final','void'].includes(phase(g)):['live','pre'].includes(phase(g)))).sort((a,b)=>screenName==='Results'?b.date-a.date:Number(phase(b)==='live')-Number(phase(a)==='live')||a.date-b.date);
+ $('list').innerHTML=list.length?list.slice(0,limit).map(isBet?ticket:card).join('')+(list.length>limit?'<button class="fill" id="more">Load more · '+(list.length-limit)+'</button>':''):'<article>'+(!checked&&!isBet?'Loading matches…':screenName==='Live'?'No verified live games for this filter.':'No matching '+(isBet?'tickets':'matches')+'.')+'</article>';drawSlip()}
+document.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if(d.view!==undefined||d.sport){if(d.view!==undefined){screenName=views[Number(d.view)];sport='all';$('find').value=''}else sport=d.sport;limit=45;draw();window.scrollTo(0,0)}if(d.id)select(d.id,Number(d.i));if(d.remove!==undefined&&!busy){slip.splice(Number(d.remove),1);draw()}if(b.id==='more'){limit+=45;draw()}if(b.parentNode.id==='increments'){$('stake').value=b.textContent==='Clear'?'':Number($('stake').value)+Number(b.textContent);drawSlip()}});
+$('quick').onclick=()=>$('slip').classList.add('open');$('closeSlip').onclick=()=>$('slip').classList.remove('open');$('find').oninput=()=>{limit=45;draw()};$('stake').oninput=drawSlip;$('refresh').onclick=()=>{refresh(true);pull()};$('place').onclick=place;
+for(const g of read('board-2',[]))ingest(g);draw();connect();refresh(true);
+setInterval(()=>{if(!document.hidden)refresh()},30000);setInterval(()=>{if(!document.hidden&&user)pull()},6500);
+function resume(){if(!document.hidden){pull();refresh(true)}}window.addEventListener('online',resume);document.addEventListener('visibilitychange',resume);
+</script></html>
